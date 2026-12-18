@@ -1,0 +1,1154 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "e01",
+      "file": "clips/e01.mp4",
+      "kind": "negative",
+      "motion": "static",
+      "target": "Candle shafts",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "A small flame flickers. No rigid body changes position."
+    },
+    {
+      "id": "e02",
+      "file": "clips/e02.mp4",
+      "kind": "positive",
+      "motion": "roll",
+      "target": "Brown ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 36,
+      "range_s": [
+        2.75,
+        3.375
+      ],
+      "points": [
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.175,
+          "y": 0.414815,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.258333,
+          "y": 0.414815,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.3375,
+          "y": 0.414815,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.420833,
+          "y": 0.407407,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.466667,
+          "y": 0.407407,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.541667,
+          "y": 0.4,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.620833,
+          "y": 0.392593,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.7,
+          "y": 0.385185,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.775,
+          "y": 0.377778,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.85,
+          "y": 0.37037,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.9125,
+          "y": 0.355556,
+          "uncertainty_px": 10
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The ball passes in front of the white box and exits right. Motion blur and a shadow extend its apparent width."
+    },
+    {
+      "id": "e03",
+      "file": "clips/e03.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Blue ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 54,
+      "range_s": [
+        2.875,
+        3.25
+      ],
+      "points": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.525,
+          "y": 0.17037,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.529167,
+          "y": 0.251852,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.533333,
+          "y": 0.362963,
+          "uncertainty_px": 20
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.541667,
+          "y": 0.6,
+          "uncertainty_px": 12
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.541667,
+          "y": 0.533333,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.541667,
+          "y": 0.585185,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.541667,
+          "y": 0.6,
+          "uncertainty_px": 8
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Release into green sand. A small upward rebound follows contact around frame 49. The first point is near release. Do not fit a single flight across impact."
+    },
+    {
+      "id": "e04",
+      "file": "clips/e04.mp4",
+      "kind": "ambiguous",
+      "motion": "depth",
+      "target": "Falling sand packet",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 6,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "An overhead view strongly compresses displacement into depth. A hand withdraws and the on-screen stopwatch changes. No plane scale."
+    },
+    {
+      "id": "e05",
+      "file": "clips/e05.mp4",
+      "kind": "negative",
+      "motion": "occlusion",
+      "target": "Orange ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 51,
+      "range_s": [
+        0.0,
+        7.0
+      ],
+      "points": [
+        {
+          "frame": 0,
+          "t": 0.0,
+          "x": 0.529167,
+          "y": 0.77037,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 16,
+          "t": 1.0,
+          "x": 0.529167,
+          "y": 0.77037,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 56,
+          "t": 3.5,
+          "x": 0.529167,
+          "y": 0.77037,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 112,
+          "t": 7.0,
+          "x": 0.529167,
+          "y": 0.77037,
+          "uncertainty_px": 8
+        }
+      ],
+      "occluded_s": [
+        [
+          1.625,
+          2.875
+        ]
+      ],
+      "notes": "The ball stays put as the basket covers and uncovers it. The basket has genuine driven motion. Treat only the ball as the stationary control."
+    },
+    {
+      "id": "e06",
+      "file": "clips/e06.mp4",
+      "kind": "ambiguous",
+      "motion": "swing",
+      "target": "Outer pairs of cradle bobs",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The two moving pairs alternate between sides, with impacts and overlapping reflections. A single continuous bob trajectory cannot represent both pairs."
+    },
+    {
+      "id": "e07",
+      "file": "clips/e07.mp4",
+      "kind": "positive",
+      "motion": "roll",
+      "target": "Blue ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 40,
+      "range_s": [
+        2.6875,
+        3.4375
+      ],
+      "points": [
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "x": 0.091667,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.170833,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.25,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.320833,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.408333,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.454167,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.529167,
+          "y": 0.466667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.595833,
+          "y": 0.444444,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.658333,
+          "y": 0.451852,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.725,
+          "y": 0.466667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.795833,
+          "y": 0.481481,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.866667,
+          "y": 0.488889,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.920833,
+          "y": 0.496296,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The ball crosses onto a transparent support. Ignore the dimmer reflection beneath. Apparent continuation past the wood does not establish free fall."
+    },
+    {
+      "id": "e08",
+      "file": "clips/e08.mp4",
+      "kind": "ambiguous",
+      "motion": "compression",
+      "target": "Kettlebell and paper cup",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The descending weight crushes a cup. Handle and body enter at different times. Driven descent and free fall cannot be separated from this view."
+    },
+    {
+      "id": "e09",
+      "file": "clips/e09.mp4",
+      "kind": "ambiguous",
+      "motion": "flow",
+      "target": "Liquid striking duck",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The fluid spreads and partially obscures a rigid object. A centroid of the spreading color need not correspond to a moving body."
+    },
+    {
+      "id": "e10",
+      "file": "clips/e10.mp4",
+      "kind": "negative",
+      "motion": "static",
+      "target": "Glass of red liquid",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The foreground glass and background vessel stay in place. No substantial rigid translation."
+    },
+    {
+      "id": "e11",
+      "file": "clips/e11.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Yellow mug body",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 34,
+      "range_s": [
+        2.75,
+        3.0
+      ],
+      "points": [
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.458333,
+          "y": 0.162963,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.458333,
+          "y": 0.185185,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.458333,
+          "y": 0.251852,
+          "uncertainty_px": 15
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.4625,
+          "y": 0.422222,
+          "uncertainty_px": 14
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.466667,
+          "y": 0.533333,
+          "uncertainty_px": 21
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Label the intact body, excluding handle. Release near frame 44. Stop before shattering at frame 49. A fragment after impact is a different target."
+    },
+    {
+      "id": "e12",
+      "file": "clips/e12.mp4",
+      "kind": "positive",
+      "motion": "roll",
+      "target": "Orange ball at right of cluster",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 26,
+      "range_s": [
+        3.1875,
+        3.9375
+      ],
+      "points": [
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.679167,
+          "y": 0.377778,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.7375,
+          "y": 0.385185,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.783333,
+          "y": 0.385185,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 57,
+          "t": 3.5625,
+          "x": 0.833333,
+          "y": 0.385185,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 59,
+          "t": 3.6875,
+          "x": 0.879167,
+          "y": 0.385185,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 61,
+          "t": 3.8125,
+          "x": 0.920833,
+          "y": 0.385185,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 63,
+          "t": 3.9375,
+          "x": 0.958333,
+          "y": 0.385185,
+          "uncertainty_px": 7
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The gray incoming ball acts through the brown ball. Track the outgoing orange ball only, through the last fully visible sample. A gray inbound track is also real."
+    },
+    {
+      "id": "e13",
+      "file": "clips/e13.mp4",
+      "kind": "ambiguous",
+      "motion": "expansion",
+      "target": "Black balloon",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "Growth changes size, shape and center. Its outline is an unreliable proxy for a rigid trajectory."
+    },
+    {
+      "id": "e14",
+      "file": "clips/e14.mp4",
+      "kind": "positive",
+      "motion": "projectile",
+      "target": "Small red juggling ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 9,
+      "radius_px": 11,
+      "range_s": [
+        3.5,
+        8.3125
+      ],
+      "points": [
+        {
+          "frame": 56,
+          "t": 3.5,
+          "x": 0.708333,
+          "y": 0.688889,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 63,
+          "t": 3.9375,
+          "x": 0.7125,
+          "y": 0.577778,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 70,
+          "t": 4.375,
+          "x": 0.7125,
+          "y": 0.474074,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 77,
+          "t": 4.8125,
+          "x": 0.7125,
+          "y": 0.392593,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 84,
+          "t": 5.25,
+          "x": 0.716667,
+          "y": 0.266667,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 91,
+          "t": 5.6875,
+          "x": 0.716667,
+          "y": 0.222222,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 98,
+          "t": 6.125,
+          "x": 0.720833,
+          "y": 0.2,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 105,
+          "t": 6.5625,
+          "x": 0.720833,
+          "y": 0.192593,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 112,
+          "t": 7.0,
+          "x": 0.725,
+          "y": 0.192593,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 119,
+          "t": 7.4375,
+          "x": 0.725,
+          "y": 0.214815,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 126,
+          "t": 7.875,
+          "x": 0.729167,
+          "y": 0.251852,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 133,
+          "t": 8.3125,
+          "x": 0.733333,
+          "y": 0.311111,
+          "uncertainty_px": 6
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Teaching video with a vertical throw played in slow motion, repeated frames and an overlaid timer. Times here refer to the player. The on-screen timer is a different clock. The label covers only the flight above the hand."
+    },
+    {
+      "id": "e15",
+      "file": "clips/e15.mp4",
+      "kind": "negative",
+      "motion": "static",
+      "target": "Glass and dispenser",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "Changing liquid level and color occur inside stationary vessels. Negative for a moving rigid target."
+    },
+    {
+      "id": "e16",
+      "file": "clips/e16.mp4",
+      "kind": "positive",
+      "motion": "swing",
+      "target": "Rightmost cradle bob",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 22,
+      "range_s": [
+        3.125,
+        5.625
+      ],
+      "points": [
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.720833,
+          "y": 0.62963,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.7625,
+          "y": 0.592593,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 62,
+          "t": 3.875,
+          "x": 0.704167,
+          "y": 0.637037,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 64,
+          "t": 4.0,
+          "x": 0.758333,
+          "y": 0.6,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 76,
+          "t": 4.75,
+          "x": 0.75,
+          "y": 0.607407,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 88,
+          "t": 5.5,
+          "x": 0.7375,
+          "y": 0.614815,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 90,
+          "t": 5.625,
+          "x": 0.708333,
+          "y": 0.637037,
+          "uncertainty_px": 7
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Samples on successive rightward excursions of the same bob. Left bob motion is also real. Impacts interrupt each swing. No free pendulum period or energy inferred."
+    },
+    {
+      "id": "e17",
+      "file": "clips/e17.mp4",
+      "kind": "ambiguous",
+      "motion": "occlusion",
+      "target": "Orange ball behind rotating paper",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The lowering mechanism and rotating paper obscure the target. Continuity cannot be verified during the long gap."
+    },
+    {
+      "id": "e18",
+      "file": "clips/e18.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Yellow toy duck",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 30,
+      "range_s": [
+        2.875,
+        3.125
+      ],
+      "points": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.497917,
+          "y": 0.112593,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.495833,
+          "y": 0.17037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.495833,
+          "y": 0.244444,
+          "uncertainty_px": 14
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.5,
+          "y": 0.37037,
+          "uncertainty_px": 14
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.5,
+          "y": 0.548148,
+          "uncertainty_px": 16
+        }
+      ],
+      "occluded_s": [
+        [
+          3.25,
+          7.9375
+        ]
+      ],
+      "notes": "Use the center of the silhouette before the duck disappears into the box. Frame 50 is partially obscured and blurred. No visible rebound."
+    },
+    {
+      "id": "e19",
+      "file": "clips/e19.mp4",
+      "kind": "negative",
+      "motion": "rotation",
+      "target": "Yellow smiley ball center",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 70,
+      "range_s": [
+        0.0,
+        7.5
+      ],
+      "points": [
+        {
+          "frame": 0,
+          "t": 0.0,
+          "x": 0.508333,
+          "y": 0.4,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 64,
+          "t": 4.0,
+          "x": 0.504167,
+          "y": 0.4,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 120,
+          "t": 7.5,
+          "x": 0.508333,
+          "y": 0.4,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Surface markings rotate but the center stays approximately fixed. Negative for substantial translation, not for angular motion."
+    },
+    {
+      "id": "e20",
+      "file": "clips/e20.mp4",
+      "kind": "ambiguous",
+      "motion": "reflection",
+      "target": "Suspended orange ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "An attached mechanism lowers a ball beside a mirror. The reflection depicts the same object and the support complicates a free-flight interpretation."
+    },
+    {
+      "id": "e21",
+      "file": "clips/e21.mp4",
+      "kind": "positive",
+      "motion": "rebound",
+      "target": "Gray ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 26,
+      "range_s": [
+        2.6875,
+        3.8125
+      ],
+      "points": [
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "x": 0.108333,
+          "y": 0.362963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.2375,
+          "y": 0.377778,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.375,
+          "y": 0.392593,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.479167,
+          "y": 0.4,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.541667,
+          "y": 0.407407,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.570833,
+          "y": 0.407407,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.525,
+          "y": 0.422222,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.454167,
+          "y": 0.437037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 56,
+          "t": 3.5,
+          "x": 0.4,
+          "y": 0.459259,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 58,
+          "t": 3.625,
+          "x": 0.3375,
+          "y": 0.466667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 60,
+          "t": 3.75,
+          "x": 0.279167,
+          "y": 0.481481,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 61,
+          "t": 3.8125,
+          "x": 0.25,
+          "y": 0.488889,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The incoming ball reverses horizontal direction near the weight between frames 50 and 52. Track the same ball, excluding its shadow, on both sides of the reversal."
+    },
+    {
+      "id": "e22",
+      "file": "clips/e22.mp4",
+      "kind": "ambiguous",
+      "motion": "placement",
+      "target": "Top pink block",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "A tool positions and releases a block onto a support. The placement is controlled and the stack stays upright."
+    },
+    {
+      "id": "e23",
+      "file": "clips/e23.mp4",
+      "kind": "negative",
+      "motion": "occlusion",
+      "target": "Painted teapot body",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 66,
+      "range_s": [
+        0.0,
+        2.75
+      ],
+      "points": [
+        {
+          "frame": 0,
+          "t": 0.0,
+          "x": 0.55,
+          "y": 0.585185,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 40,
+          "t": 2.5,
+          "x": 0.55,
+          "y": 0.585185,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.55,
+          "y": 0.585185,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [
+        [
+          3.375,
+          7.9375
+        ]
+      ],
+      "notes": "A moving cloth hides the stationary teapot. Stop reporting observed teapot positions once covered. The cloth itself deforms and moves."
+    },
+    {
+      "id": "e24",
+      "file": "clips/e24.mp4",
+      "kind": "positive",
+      "motion": "roll",
+      "target": "Brown ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 36,
+      "range_s": [
+        2.6875,
+        3.25
+      ],
+      "points": [
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "x": 0.104167,
+          "y": 0.42963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.1875,
+          "y": 0.42963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.266667,
+          "y": 0.42963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.345833,
+          "y": 0.42963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.429167,
+          "y": 0.422222,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.470833,
+          "y": 0.422222,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.55,
+          "y": 0.422222,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.629167,
+          "y": 0.414815,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.708333,
+          "y": 0.414815,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.7875,
+          "y": 0.407407,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [
+        [
+          3.5,
+          7.9375
+        ]
+      ],
+      "notes": "The ball rolls toward the box and disappears inside. The center is labeled only before substantial occlusion. No extrapolation inside the box."
+    }
+  ]
+}

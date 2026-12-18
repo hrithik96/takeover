@@ -1,0 +1,379 @@
+{
+  "html": "4c93a9905d9a2d2d01f74ef3a5eafb4c173726121ffde90534604775927cc4c9",
+  "browser": "134.0.6998.166",
+  "transforms": {
+    "source": [],
+    "small": [
+      "-vf",
+      "scale=480:-2",
+      "-crf",
+      "23"
+    ],
+    "compressed": [
+      "-crf",
+      "35"
+    ],
+    "sparse": [
+      "-vf",
+      "fps=12",
+      "-crf",
+      "23"
+    ]
+  },
+  "retained": {
+    "source": 12,
+    "small": 10,
+    "compressed": 11,
+    "sparse": 8
+  },
+  "results": [
+    {
+      "name": "0011",
+      "cases": {
+        "source": {
+          "title": "How much less push would it take?",
+          "action": "Try a change",
+          "sha256": "382c22a0c3eb36c308a3e50316b7d4cf9b1e514da72eeabaf307142f20b637aa",
+          "sameAction": true
+        },
+        "small": {
+          "title": "How much less push would it take?",
+          "action": "Try a change",
+          "sha256": "5377285e2c9dfa576f3be0722fd3821b3eb639114d506f2185017f42891a1ef8",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "How much less push would it take?",
+          "action": "Try a change",
+          "sha256": "32c98189fee76d76919990cfb046d5b24392d9d187e53dcca60fea09063f8c9b",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Where will it be in half a second?",
+          "action": "Guess where it goes",
+          "sha256": "2dbb55258b3016ba6319fa3142ca579b82655cd17949b35e69c74f4498ebf3a3",
+          "sameAction": false
+        }
+      }
+    },
+    {
+      "name": "0020",
+      "cases": {
+        "source": {
+          "title": "How far will it climb?",
+          "action": "Try a change",
+          "sha256": "c206df607afeebb90c7a8f40bed9eccd5f1cda0d3c655ddf91669276fc5c3bf5",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "68dbc66be83ab7684916766c63132a5b84040d1d9cc6b648993782e3a70f217a",
+          "sameAction": false
+        },
+        "compressed": {
+          "title": "How far will it climb?",
+          "action": "Try a change",
+          "sha256": "702736ddb39eea739aa15d5367d70cec18e2aa4c82dbd03e4585e2c2dbf67d8a",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "98de9b44cb83bad3dee44b385c9c15e0e59d45b2c7c9d8679d4741e536f135b7",
+          "sameAction": false
+        }
+      }
+    },
+    {
+      "name": "example",
+      "cases": {
+        "source": {
+          "title": "Can you hit both balls?",
+          "action": "Try this shot",
+          "sha256": "72ed362a01881253273f810e5b01bf8d16472f3119882e709e087c7261f0ea7b",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Can you hit both balls?",
+          "action": "Try this shot",
+          "sha256": "bd8014c2be4554625b2f4b9da2d9fd18674ec95f647307cd615fe7b6963c5034",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "Can you hit both balls?",
+          "action": "Try this shot",
+          "sha256": "683c0ec952a5ee6e60040d0f50f994ee52f7bb61c29115c92a7aafa5ea2b71ca",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Can you hit both balls?",
+          "action": "Try this shot",
+          "sha256": "b3a6bf13d42f40b3fccdb7bacda4e840ec90f0bbffe424958e1ef4e7f5df792f",
+          "sameAction": true
+        }
+      }
+    },
+    {
+      "name": "second",
+      "cases": {
+        "source": {
+          "title": "Can you hit both balls?",
+          "action": "Try this shot",
+          "sha256": "9dc73eb7304d864d7918881ab5b4ebe340390c7294d754a2a49a10f46851a3dc",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Can you hit both balls?",
+          "action": "Try this shot",
+          "sha256": "202552dacca38dba81a7968c8d9f61f3385040c82ec633682b99ce333b3a9b54",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "Can you hit both balls?",
+          "action": "Try this shot",
+          "sha256": "b2f45ff2a7a6127b3a5086766e0e93bd83c1887890d0e094d2da6905ef8a25da",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "6ce8d8c1026bf7c7db94a57ccb90e060f40330cbb6c20a28598bf352fb2fb24c",
+          "sameAction": false
+        }
+      }
+    },
+    {
+      "name": "blocked",
+      "cases": {
+        "source": {
+          "title": "What if the peg moved?",
+          "action": "Move the peg",
+          "sha256": "4dc7e4c2826a3bd4709d2831c3a687fcd0351f986691fb08ba6ca531cdc7fdd8",
+          "sameAction": true
+        },
+        "small": {
+          "title": "What if the peg moved?",
+          "action": "Move the peg",
+          "sha256": "beed5caf10a1d2bc8462444ce52b54c7dabbf69a0d665e3593f0f07fcd7cf672",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "What if the peg moved?",
+          "action": "Move the peg",
+          "sha256": "14abdf145101e7c1da9bf78d0ac6597fe95c9251073357044bd2d59816384278",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "What if the peg moved?",
+          "action": "Move the peg",
+          "sha256": "789378a4681e9123388c87558cb757ec4db660b3be91bb73b4189fd9fda9486c",
+          "sameAction": true
+        }
+      }
+    },
+    {
+      "name": "movement",
+      "cases": {
+        "source": {
+          "title": "Can green beat gold?",
+          "action": "Race the rollers",
+          "sha256": "55795224f35a0ed5aed3a76e8256e1b217aa52ce604f67c66869b45614000006",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Can green beat gold?",
+          "action": "Race the rollers",
+          "sha256": "ff4440092e3be692a0058b03b4a55c8e4f5a9838409b95e047c338bd2dc501aa",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "Can green beat gold?",
+          "action": "Race the rollers",
+          "sha256": "7674bd9f451b118c0639b89754a36c8cd50617d6ddf6b606f78b52605faa2b15",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Can green beat gold?",
+          "action": "Race the rollers",
+          "sha256": "64489a727f03330826fc4bb754cd6fd2f91b3bc3a549d1137f8317194837fcaf",
+          "sameAction": true
+        }
+      }
+    },
+    {
+      "name": "magnet",
+      "cases": {
+        "source": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "a738b75633eeb5336b8f569206905dd0c1cd03d9f12f6ff3ee745c4dd2f5c7ce",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "0f20971239babf4755d1123f12294131929a725b67ec513913d5ef2990c52408",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "2415c10c06a948d6ce773da88580f90e6bc1382bc76e7c1a5bcbbf9e5f31908b",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "44359a35f19825fcbd19d5bf6a3c9fdf8053f04628f0818ca1217dc6f6159a92",
+          "sameAction": true
+        }
+      }
+    },
+    {
+      "name": "jump",
+      "cases": {
+        "source": {
+          "title": "Air time · 0.43 s",
+          "action": "Review jump",
+          "sha256": "4186bbcfe3beac69aee95e055b260e0397ad65df66c3a40d6a1dda196332aa7f",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Air time · 0.42 s",
+          "action": "Review jump",
+          "sha256": "9e67f9e04db5cc7cf4d67293ea419d278d69bc35b6b20ecc6d641d3e55986048",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "Air time · 0.42 s",
+          "action": "Review jump",
+          "sha256": "df9ee0f855bac12ccf62cad29f471ee4eb17698451ba44028311fa4da4451bbe",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Air time · 0.42 s",
+          "action": "Review jump",
+          "sha256": "1a4ea18d6097bd26b5ebc3f920cf2fc32a45067bccb6355490bd1ad1297cad74",
+          "sameAction": true
+        }
+      }
+    },
+    {
+      "name": "e14",
+      "cases": {
+        "source": {
+          "title": "Change the flight path",
+          "action": "Try a change",
+          "sha256": "6168c7f4fd7fe4321d7748544db5f9cf68d169da93116a9b61f95358f841df1d",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Change the flight path",
+          "action": "Try a change",
+          "sha256": "8ae4adc5c536056cbc1e262a8645a21904ed14b9f6df52570b6e11a4fbea8860",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "f07e21464668246af03b64dd8fc3d000f401efd045fa94f3d4e40b840bc18bd0",
+          "sameAction": false
+        },
+        "sparse": {
+          "title": "Change the flight path",
+          "action": "Try a change",
+          "sha256": "8c8ed4be15fbc6ca2d54b90c8219aeec4a5e31698c2b6fcf1e8ad2b9a0e8be29",
+          "sameAction": true
+        }
+      }
+    },
+    {
+      "name": "e21",
+      "cases": {
+        "source": {
+          "title": "Redirect the rebound",
+          "action": "Try a change",
+          "sha256": "0c71f6df60be8bddc22cf6adc2fc4a91cf7b8f998614b2b9528359a4366f31af",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Where will it be in half a second?",
+          "action": "Guess where it goes",
+          "sha256": "2b70bb80431d772a4e84b849c0362c5cf27012d3b06438ad461d9f15fef1dba9",
+          "sameAction": false
+        },
+        "compressed": {
+          "title": "Redirect the rebound",
+          "action": "Try a change",
+          "sha256": "5c4506aaaf04b119f6fe6c8db342dc03aea1014b73531689b40f1187cc033433",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Where will it be in half a second?",
+          "action": "Guess where it goes",
+          "sha256": "1da35e62b0eb6d34b05f67c905ae88ef61bfd427fac8cc929b9f54834d25177b",
+          "sameAction": false
+        }
+      }
+    },
+    {
+      "name": "c03",
+      "cases": {
+        "source": {
+          "title": "Change the rotation rate",
+          "action": "Try a change",
+          "sha256": "ecc03a7763331494dde2aed743326d92f421f7ada7f1f24ba6e475022381aa1a",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Change the rotation rate",
+          "action": "Try a change",
+          "sha256": "9c1b388d5c8f2af5903468e4796234796cec2b4d517547f95de11c5343caf1d4",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "Change the rotation rate",
+          "action": "Try a change",
+          "sha256": "26e4c6fa2d4cd51144dee35a26a3202f28187f9d31e843e1d18dfb6343eaf6b4",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Change the rotation rate",
+          "action": "Try a change",
+          "sha256": "926011a85365a1563de6b4a0471f083136b906adb2216f65a5541f14eddcac8f",
+          "sameAction": true
+        }
+      }
+    },
+    {
+      "name": "0014",
+      "cases": {
+        "source": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "e72d34cb486447d1fb80eab43c3538cee1885b20331c53d19f4ee708b8177d50",
+          "sameAction": true
+        },
+        "small": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "b6ff1cd953206c76a7186af6b6a535771a85e9043e39e6f7b31630f6a7c28ff4",
+          "sameAction": true
+        },
+        "compressed": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "d6d336cbce0e8f87b10c591c682cd95fe7965764da5b93a6e8f1de149e9e204c",
+          "sameAction": true
+        },
+        "sparse": {
+          "title": "Move time with the object",
+          "action": "Drag through time",
+          "sha256": "1dc8ec8467762b60e6dac33100e4f5901abf72bb43977d38921ce73f96bfc051",
+          "sameAction": true
+        }
+      }
+    }
+  ]
+}

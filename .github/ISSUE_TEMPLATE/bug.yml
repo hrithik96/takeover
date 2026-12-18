@@ -1,0 +1,30 @@
+name: Report a player problem
+description: A control, recording or simulation behaved unexpectedly.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use an example from the Library or synthetic footage.
+        Leave out personal clips, identifying filenames, private paths and account details.
+        For security issues, see SECURITY.md.
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, operating system and Takeover version
+      placeholder: Chrome 134 on macOS, main at commit …
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce this?
+      description: Include the clip name, playback time, actions and whether you used touch, mouse or keyboard.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+      description: For motion errors, describe which object went off course and when.
+    validations:
+      required: true

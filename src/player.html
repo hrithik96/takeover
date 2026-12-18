@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; media-src blob:; worker-src blob:; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><title>Takeover · Try a different move</title>
+<style>
+/*STYLE*/
+</style></head><body><main>
+<header class="line masthead">
+<div class="brand"><svg viewBox="0 0 29 26" aria-hidden="true"><path d="M1 1v24l17-12z" fill="currentColor"/><path d="M13 1v24l16-12z" fill="#ffd47a"/></svg>Takeover</div>
+<div class="row head-actions">
+<button id="quickLibrary" class="plain" aria-controls="library" aria-expanded="false">Library</button>
+<button id="clear" class="plain" hidden>Clear</button>
+<label class="file" id="pick"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M2 6V3h5l2 2h5v8H2V6Z"/></svg>Open video<input type="file" id="file" accept="video/*"></label>
+</div>
+</header>
+<div class="desk"><section id="viewer" aria-label="Video player">
+<div class="line labelbar"><span id="source" class="scene-name" tabindex="-1">Corner shot</span><span id="flag" class="tag">Video</span></div>
+<div id="stage" class="stage"><video playsinline muted id="clip" preload="auto" disablePictureInPicture disableRemotePlayback></video><canvas id="reference" hidden aria-hidden="true"></canvas><canvas id="overlay" role="application" hidden aria-label="Interactive video frame"></canvas><div id="empty" class="empty">Opening video…</div><span class="pane-tag" id="originalPane" hidden>Recorded</span><span class="pane-tag sim-pane" id="attemptPane" hidden>Simulation</span><div id="powerRead" hidden>Pull back</div><div id="choose" hidden><button id="choice0"><canvas></canvas><span></span></button><button id="choice1"><canvas></canvas><span></span></button></div><button id="moment" hidden></button><div id="busy" class="busy"></div></div>
+<div class="rail" id="rail"><button id="toggle" class="plain">Play</button><input id="scrub" aria-label="Seek in current replay" type="range" min="0" max="1" step=".001" value="0"><span id="time" class="mono">0:00 / 0:00</span><button id="speed" class="plain" aria-label="Playback speed: 1×" title="Change playback speed">1×</button></div>
+
+<div class="line action">
+<div class="action-copy" aria-live="polite"><h1 id="title">Finding a moment…</h1><div class="sub" id="tip">You can watch while we check the video.</div></div>
+<div class="row buttons"><button id="paths" hidden aria-pressed="false">Show paths</button><button id="nextShot" hidden>Play from here</button><button id="compare" hidden>Compare</button><button id="back" hidden>Watch original</button><button id="changeJump" class="gold" hidden>Change jump height</button><button id="primary" class="gold" hidden>Try this shot</button></div>
+</div>
+<details id="english" class="drawer" hidden>
+<summary>Shot tools</summary>
+<div class="row drawer-body"><span class="sub">Cue spin</span><div class="row" role="group" aria-label="Side spin"><button data-spin="-.60">Left</button><button data-spin="0">Center</button><button data-spin=".60">Right</button></div><button id="finder">Find a line</button></div>
+</details>
+<details id="replayTools" class="drawer" hidden><summary>Replay tools</summary><div class="row drawer-body"><button id="saveReplay" hidden>Save replay</button></div></details>
+<details id="explore" class="drawer" hidden><summary>Explore this video</summary>
+<div id="tools" class="row drawer-body">
+<button id="track" title="Follow a detail across recorded frames"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></svg>Track a point</button>
+<button id="smooth" title="Estimate in-between frames"><svg viewBox="0 0 24 24"><path d="M4 7a9 9 0 1 1 0 10M2 10v4M10 8l6 4-6 4z"/></svg>Smooth slow-mo</button>
+<button id="stir" title="Try a simulated flow effect"><svg viewBox="0 0 24 24"><path d="M2 7q4-4 10 0t10 0M2 12q4-4 10 0t10 0M2 17q4-4 10 0t10 0"/></svg>Stir particles</button>
+<button id="tether" title="Attach a simulated pendulum"><svg viewBox="0 0 24 24"><path d="M6 4h12m-6 0 5 11M3 15q3 5 9 5"/><circle cx="17" cy="18" r="3"/></svg>Pendulum</button>
+<button id="reaction" title="Stop the clip at a target pose"><svg viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m0 8 4-4"/></svg>Timing challenge</button>
+<button id="cut" hidden>Choose the cut</button><button id="grab" hidden>Drag through time</button>
+</div></details>
+<details hidden id="review" class="drawer">
+<summary>Review timing and compare poses</summary>
+<div id="stills"></div>
+<div class="row"><span class="sub" id="sheetStatus"></span><button class="small" id="saveSheet" hidden>Save six frames locally</button></div>
+<div id="activityMap" hidden><button id="peak">Loop main movement</button><canvas width="920" height="44" id="profile" aria-hidden="true"></canvas></div>
+<div class="row" id="reviewButtons">
+<button id="previous" aria-label="Back one thirtieth of a second">− 1/30 s</button>
+<button id="forward" aria-label="Forward one thirtieth of a second">+ 1/30 s</button>
+<button id="pin" aria-pressed="false">Pin frame</button><button id="markIn">Mark start</button><button id="markOut">Mark end</button>
+<button id="loop" aria-pressed="false">Loop</button><button id="resetRange">Reset</button>
+<button id="download" hidden>Save CSV</button>
+</div>
+<p class="mono" id="rangeLabel" aria-live="polite"></p><p class="sub" id="evidence"></p>
+</details>
+<div id="credits"></div>
+</section>
+<aside id="library" aria-labelledby="libraryTitle">
+<div class="line strip"><h2 id="libraryTitle"><span id="libraryLabel">Try another video</span> <span id="count" hidden></span></h2><button class="plain" id="browse" aria-expanded="false" aria-controls="filters examples">View all</button></div>
+<div id="filters" hidden><input id="search" type="search" placeholder="Find a video" aria-label="Search videos"><select aria-label="Filter videos" id="filter"><option>All</option><option>Simulate</option><option>Path</option><option>Review</option><option>Sport</option><option>Motion</option><option>Experiments</option><option>Everyday</option></select></div>
+<div id="examples" role="group" aria-label="Example videos"></div>
+<div id="noMatches" hidden>No matching videos. <button class="plain" id="resetFilter">Clear filters</button></div>
+</aside></div>
+<footer>Offline player <span aria-hidden="true">·</span> Open or drop a video. Your file stays in this tab.</footer>
+</main><script>
+/*BUNDLE*/
+</script></body></html>

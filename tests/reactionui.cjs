@@ -1,0 +1,40 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {resolve}=require('node:path');
+const {pathToFileURL}=require('node:url');
+const {chromium}=require('playwright');
+(async()=>{
+ const browser=await chromium.launch(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{channel:'chrome'});
+ try{
+  const page=await browser.newPage({offline:true,hasTouch:true,viewport:{width:360,height:780}}),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(18000);
+  const click=id=>page.click('#'+id),text=id=>page.textContent('#'+id);
+  await page.goto(pathToFileURL(resolve(__dirname,'../dist/index.html')).href);
+  await page.waitForSelector('#reaction',{state:'attached'});
+  await page.setInputFiles('#file',resolve(__dirname,'../examples/jump.mp4'));
+  await page.waitForSelector('#reaction',{state:'attached'});
+  const open=()=>page.click('#explore summary');
+  const time=()=>page.$eval('#clip',v=>v.currentTime),before=await time();
+  const pixels=id=>page.$eval('#'+id,c=>c.toDataURL());
+  const waitPlay=()=>page.waitForFunction(()=>document.querySelector('#reactionTap')?.textContent==='Catch'&&!document.querySelector('#reactionTap').hidden);
+  await open();await click('reaction');await page.waitForSelector('#reactionStart');
+  const target=await pixels('reactionView');
+  await click('reactionSpeed');assert.equal(await text('reactionSpeed'),'0.5×');
+  await click('reactionStart');await waitPlay();await page.keyboard.press('Space');
+  assert.match(await text('title'),/ms early/);assert.equal(await pixels('reactionGoal'),target);
+  assert.notEqual(await pixels('reactionView'),target);
+  const stamps=await page.locator('#reactionPanel span').allTextContents();
+  const [a,b]=stamps.map(t=>Number(t.match(/[\d.]+/)[0]));
+  assert.ok(Math.abs(parseInt(await text('title'))-(b-a)*1000)<1.1);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await click('reactionNext');assert.notEqual(await pixels('reactionView'),target);
+  await click('reactionSpeed');await click('reactionStart');await waitPlay();await page.tap('#reactionView');
+  assert.match(await text('title'),/ms early/);
+  await click('reactionStart');await page.getByText('Time ran out',{exact:true}).waitFor();
+  await click('reactionExit');assert.ok(Math.abs(await time()-before)<.002);
+  assert.equal(await page.locator('#reactionPanel,#reactionBar').count(),0);
+  await page.evaluate(()=>{document.querySelector('#reaction').click();document.querySelector('#clear').click()});
+  await page.waitForSelector('#empty');assert.equal(await page.locator('#reactionPanel,#reactionBar').count(),0);
+  assert.deepEqual(errors,[]);console.log('Catch the moment offline clip, score, touch, keyboard, timeout and cleanup passed');
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

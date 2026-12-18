@@ -1,0 +1,50 @@
+[
+  {
+    "id": "outdoor-slide",
+    "label": "Downhill slide",
+    "credit": "GravitySkateboards",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Freeride_Skateboarding_%26_Downhill_Slides.webm",
+    "description": "A skater carves down a sunlit street.",
+    "category": "Sport",
+    "time": 1.36,
+    "sha256": "ef0cd8000f4fae2b1c72098b5ef7d0634b3dc0aa014354c617f8e50ce7275c31"
+  },
+  {
+    "id": "outdoor-flywheel",
+    "label": "Steam flywheel",
+    "credit": "Philafrenzy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:1903_Burnley_Ironworks_company_steam_engine_close_up.ogv",
+    "description": "A connecting rod drives a red flywheel on a 1903 steam engine.",
+    "category": "Motion",
+    "time": 2.2,
+    "sha256": "033ef8c2aaff1cf105c3c3db93e67c266ffc95038309a5a544470a031f9ce46f"
+  },
+  {
+    "id": "outdoor-hover",
+    "label": "Hummingbird hover",
+    "credit": "HopefullyUsefulContribution",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hummingbird_feeding_closeup_2000fps.webm#Summary",
+    "page": "https://commons.wikimedia.org/wiki/File:Hummingbird_feeding_closeup_2000fps.webm",
+    "description": "A hummingbird feeds at a red flower in slow motion.",
+    "category": "Motion",
+    "time": 2.7,
+    "sha256": "82f08a005a421e94896fb582d23f25c7d68f7a9e92bcf0d0ee3e37d875e4b752"
+  },
+  {
+    "id": "outdoor-surge",
+    "label": "Storm surge",
+    "credit": "Nick Teague, BLM Oregon & Washington",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Crashing_waves_in_the_San_Juan_Islands_%2840007700135%29.webm",
+    "description": "A wave pours through a channel in the rocks at Cattle Point.",
+    "category": "Motion",
+    "time": 3.2,
+    "sha256": "b9258eb1a969536bc7d82f4c66e82a58661d31c7b55b08821b6fd7d5473644d1"
+  }
+]

@@ -1,0 +1,14 @@
+dist/
+node_modules/
+.DS_Store
+*.log
+*.zip
+.env*
+physics_samples/
+benchmark/clips/
+confirmation/clips/
+src/carom.webm
+playwright-report/
+test-results/
+__pycache__/
+replication/clips/

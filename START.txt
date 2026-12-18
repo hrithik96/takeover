@@ -1,0 +1,28 @@
+TAKEOVER  /  Experimental player
+
+Open index.html in desktop Chrome. No server or sign-in is required.
+
+For your own video, choose or drop a local file. Try a steady, side-on shot
+under 30 seconds and 60 MiB. Keep the action in the first ten seconds.
+
+Choose View all to browse 41 clips. Simulate changes the scene. Path
+overlays a model on a still. Review uses recorded footage. In Power jump,
+choose Change jump height and drag vertically. In Duck shower, open Explore this
+video and choose Stir particles. Try Timing challenge on a short sports recording.
+
+For a quick tour, select Table roll, choose Try a change and drag the
+gold endpoint left. Release and choose Compare. In Power jump, select
+Review jump to check the takeoff and landing. In Corner shot, choose Try this shot.
+Click to aim and drag for power. Open Shot tools to find a line.
+Replay tools lets you save a comparison in supported browsers.
+
+Review timing and compare poses works even without an accepted model.
+Pin a frame and scrub to another moment. Saving a study sheet, replay or CSV
+writes a local file that remains after you clear the player.
+
+The gold line is an estimate. A path drawn over a still is labeled as an
+overlay. The engine does not regenerate hands or arbitrary video scenes.
+Do not use jump estimates for medical decisions or as calibrated results.
+
+The accompanying media notices identify the creators, licenses and edits.
+Named source files and manifests are in the separate Takeover-Studio-source archive.

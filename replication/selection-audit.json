@@ -1,0 +1,431 @@
+{
+  "original_selection_sha256": "c591b26679cc82566c2095a97e3fe90a5054d8bb06068bc485460dc2ed234c88",
+  "rule": "Before scoring, compare every take-2 source MD5 against all take-1 16 FPS objects. Exclude byte repeats. For duplicate controls in original order, assign distinct nonduplicate take-2 center views in ascending numeric ID order from scenarios labeled negative in the prior 24 and 15 clip sets. Exclude scenarios already selected. Freeze replacements before fetching them. Retain every other trial as originally selected.",
+  "eligible_replacement_ids": [
+    "0263",
+    "0269",
+    "0356",
+    "0368"
+  ],
+  "exclusions": [
+    {
+      "original": [
+        "r02",
+        "0260",
+        "negative",
+        "static",
+        "Duck"
+      ],
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0062_full-videos_16FPS_perspective-center_take-1_trimmed-duck-static.mp4",
+        "generation": "1733760317896871",
+        "size": "1733274",
+        "md5Hash": "6TTFfSiQNQKyqdd+ihJ3XQ=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0260_full-videos_16FPS_perspective-center_take-2_trimmed-duck-static.mp4",
+        "generation": "1733760895177769",
+        "size": "1733274",
+        "md5Hash": "6TTFfSiQNQKyqdd+ihJ3XQ=="
+      }
+    },
+    {
+      "original": [
+        "r11",
+        "0365",
+        "negative",
+        "rotation",
+        "Smiley ball center"
+      ],
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0167_full-videos_16FPS_perspective-center_take-1_trimmed-smiley-ball-rotates.mp4",
+        "generation": "1733760377376750",
+        "size": "4053193",
+        "md5Hash": "cMwz+ZED1RYPfXnpqSdozA=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0365_full-videos_16FPS_perspective-center_take-2_trimmed-smiley-ball-rotates.mp4",
+        "generation": "1733760841424832",
+        "size": "4053193",
+        "md5Hash": "cMwz+ZED1RYPfXnpqSdozA=="
+      }
+    },
+    {
+      "original": [
+        "r15",
+        "0266",
+        "negative",
+        "static",
+        "Glass"
+      ],
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0068_full-videos_16FPS_perspective-center_take-1_trimmed-glass-stays-same.mp4",
+        "generation": "1733760325357619",
+        "size": "2676976",
+        "md5Hash": "tTDO+LhWdTAZ2k4HhE6PLw=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0266_full-videos_16FPS_perspective-center_take-2_trimmed-glass-stays-same.mp4",
+        "generation": "1733760834142337",
+        "size": "2676976",
+        "md5Hash": "tTDO+LhWdTAZ2k4HhE6PLw=="
+      }
+    }
+  ],
+  "cases": [
+    [
+      "r01",
+      "0347",
+      "positive",
+      "roll",
+      "Rolling ball in front of box"
+    ],
+    [
+      "r02",
+      "0263",
+      "negative",
+      "static",
+      "Receiving glass"
+    ],
+    [
+      "r03",
+      "0215",
+      "positive",
+      "fall",
+      "Ball dropped into sand"
+    ],
+    [
+      "r04",
+      "0395",
+      "positive",
+      "rebound",
+      "Ball approaching weight"
+    ],
+    [
+      "r05",
+      "0344",
+      "ambiguous",
+      "occlusion",
+      "Ball passing behind box"
+    ],
+    [
+      "r06",
+      "0218",
+      "positive",
+      "ramp",
+      "Ball on ramp"
+    ],
+    [
+      "r07",
+      "0209",
+      "positive",
+      "roll",
+      "Ball with no obstacle"
+    ],
+    [
+      "r08",
+      "0290",
+      "negative",
+      "static",
+      "Candle bodies"
+    ],
+    [
+      "r09",
+      "0221",
+      "positive",
+      "roll and fall",
+      "Ball rolling off edge"
+    ],
+    [
+      "r10",
+      "0212",
+      "positive",
+      "rebound",
+      "Ball approaching basket"
+    ],
+    [
+      "r11",
+      "0269",
+      "negative",
+      "static",
+      "Glass and dispenser"
+    ],
+    [
+      "r12",
+      "0200",
+      "positive",
+      "fall",
+      "Ball beside falling block"
+    ],
+    [
+      "r13",
+      "0377",
+      "ambiguous",
+      "crossing",
+      "Two passing balls"
+    ],
+    [
+      "r14",
+      "0302",
+      "positive",
+      "ramp",
+      "Marble on inclined tracks"
+    ],
+    [
+      "r15",
+      "0356",
+      "negative",
+      "occlusion",
+      "Painted teapot body"
+    ],
+    [
+      "r16",
+      "0206",
+      "positive",
+      "impact",
+      "Incoming ball approaching duck"
+    ]
+  ],
+  "audit": [
+    {
+      "id": "r01",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0149_full-videos_16FPS_perspective-center_take-1_trimmed-roll-front-box.mp4",
+        "generation": "1733760368076934",
+        "size": "4493447",
+        "md5Hash": "XEYIXv6UyhfIWmRFf/4KGQ=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0347_full-videos_16FPS_perspective-center_take-2_trimmed-roll-front-box.mp4",
+        "generation": "1733760828906664",
+        "size": "4335414",
+        "md5Hash": "kt5C8h7Inmt3Wd0nH3gV6A=="
+      }
+    },
+    {
+      "id": "r02",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0065_full-videos_16FPS_perspective-center_take-1_trimmed-fill-glass-red-drink.mp4",
+        "generation": "1733760358478657",
+        "size": "4244005",
+        "md5Hash": "KNU079Gx1rgTj3h5nt4ILg=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0263_full-videos_16FPS_perspective-center_take-2_trimmed-fill-glass-red-drink.mp4",
+        "generation": "1733760850173084",
+        "size": "3461592",
+        "md5Hash": "dJLLa/9w8MhGnOb3+lve2Q=="
+      }
+    },
+    {
+      "id": "r03",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0017_full-videos_16FPS_perspective-center_take-1_trimmed-ball-in-sand.mp4",
+        "generation": "1733760330734296",
+        "size": "3174994",
+        "md5Hash": "rjBSU8cDgFKIRF7BGtQlSQ=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0215_full-videos_16FPS_perspective-center_take-2_trimmed-ball-in-sand.mp4",
+        "generation": "1733760896455705",
+        "size": "4028195",
+        "md5Hash": "B+xRel+KQ/uKmEt0sClRBg=="
+      }
+    },
+    {
+      "id": "r04",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0197_full-videos_16FPS_perspective-center_take-1_trimmed-weight-protects-duck.mp4",
+        "generation": "1733760346972310",
+        "size": "2667017",
+        "md5Hash": "LrIovJ6vZiFNXzWMe+BYlw=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0395_full-videos_16FPS_perspective-center_take-2_trimmed-weight-protects-duck.mp4",
+        "generation": "1733760826212401",
+        "size": "2121799",
+        "md5Hash": "ZQ2XxtdMGks3VYjXPZ7FKQ=="
+      }
+    },
+    {
+      "id": "r05",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0146_full-videos_16FPS_perspective-center_take-1_trimmed-roll-behind-box.mp4",
+        "generation": "1733760328320214",
+        "size": "2798701",
+        "md5Hash": "YO22s291NdKq7n4sWdDKvA=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0344_full-videos_16FPS_perspective-center_take-2_trimmed-roll-behind-box.mp4",
+        "generation": "1733760832282392",
+        "size": "2622466",
+        "md5Hash": "cslUfsgP5dYe6Siu5KyRVA=="
+      }
+    },
+    {
+      "id": "r06",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0020_full-videos_16FPS_perspective-center_take-1_trimmed-ball-ramp.mp4",
+        "generation": "1733760339052928",
+        "size": "3363154",
+        "md5Hash": "VtoRGM2UWFub7d2U+uh3qQ=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0218_full-videos_16FPS_perspective-center_take-2_trimmed-ball-ramp.mp4",
+        "generation": "1733760851542510",
+        "size": "2608015",
+        "md5Hash": "pnl+GQG227lz9LoaMZTcxA=="
+      }
+    },
+    {
+      "id": "r07",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0011_full-videos_16FPS_perspective-center_take-1_trimmed-ball-hits-nothing.mp4",
+        "generation": "1733760366250887",
+        "size": "3337296",
+        "md5Hash": "wSGSNYkCK/wLuNflS57OHg=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0209_full-videos_16FPS_perspective-center_take-2_trimmed-ball-hits-nothing.mp4",
+        "generation": "1733760890268359",
+        "size": "3323421",
+        "md5Hash": "oxzZaz0gALOZl6YbIqETzw=="
+      }
+    },
+    {
+      "id": "r08",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0092_full-videos_16FPS_perspective-center_take-1_trimmed-lit-candle.mp4",
+        "generation": "1733760339010527",
+        "size": "2833766",
+        "md5Hash": "AECfugFEwBVpRHXt/Y23/Q=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0290_full-videos_16FPS_perspective-center_take-2_trimmed-lit-candle.mp4",
+        "generation": "1733760833742246",
+        "size": "2433193",
+        "md5Hash": "kyokeIn1i9qgpdSwWcpBhw=="
+      }
+    },
+    {
+      "id": "r09",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0023_full-videos_16FPS_perspective-center_take-1_trimmed-ball-rolls-off.mp4",
+        "generation": "1733760319593774",
+        "size": "2280007",
+        "md5Hash": "nWyVkg/iuIfYSWhfUrzkew=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0221_full-videos_16FPS_perspective-center_take-2_trimmed-ball-rolls-off.mp4",
+        "generation": "1733760872585519",
+        "size": "2105018",
+        "md5Hash": "K4jCfCR7rHxgnaSrhjeVpw=="
+      }
+    },
+    {
+      "id": "r10",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0014_full-videos_16FPS_perspective-center_take-1_trimmed-ball-in-basket.mp4",
+        "generation": "1733760331566683",
+        "size": "2249866",
+        "md5Hash": "O1ezCYbqPpFBfZ5syYrboQ=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0212_full-videos_16FPS_perspective-center_take-2_trimmed-ball-in-basket.mp4",
+        "generation": "1733760864463204",
+        "size": "2056769",
+        "md5Hash": "DSg9QUXLTBVYNav8mFhdCw=="
+      }
+    },
+    {
+      "id": "r11",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0071_full-videos_16FPS_perspective-center_take-1_trimmed-juice-in-water.mp4",
+        "generation": "1733760338333879",
+        "size": "4289305",
+        "md5Hash": "6RT/U99IaPNHg+EFPBnPdg=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0269_full-videos_16FPS_perspective-center_take-2_trimmed-juice-in-water.mp4",
+        "generation": "1733760826565113",
+        "size": "3908857",
+        "md5Hash": "XAE5QCgwb7VvRG+CZHvQBQ=="
+      }
+    },
+    {
+      "id": "r12",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0002_full-videos_16FPS_perspective-center_take-1_trimmed-ball-and-block-fall.mp4",
+        "generation": "1733760351654412",
+        "size": "2194978",
+        "md5Hash": "4a6l346J2h2QXgFRuI/5Rg=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0200_full-videos_16FPS_perspective-center_take-2_trimmed-ball-and-block-fall.mp4",
+        "generation": "1733760889384498",
+        "size": "2175602",
+        "md5Hash": "tyjtAo4KSNHGLpAQDB9WJQ=="
+      }
+    },
+    {
+      "id": "r13",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0179_full-videos_16FPS_perspective-center_take-1_trimmed-two-balls-pass.mp4",
+        "generation": "1733760339769246",
+        "size": "3797428",
+        "md5Hash": "TvNWZbo5NxKLhm4/kgKnnQ=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0377_full-videos_16FPS_perspective-center_take-2_trimmed-two-balls-pass.mp4",
+        "generation": "1733760867469913",
+        "size": "4706588",
+        "md5Hash": "hnhhq+rx7Y8qXuSBDqetkg=="
+      }
+    },
+    {
+      "id": "r14",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0104_full-videos_16FPS_perspective-center_take-1_trimmed-marble-run-x.mp4",
+        "generation": "1733760321334301",
+        "size": "2279234",
+        "md5Hash": "iqh9SbtaifUJLhUgJ5MsVQ=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0302_full-videos_16FPS_perspective-center_take-2_trimmed-marble-run-x.mp4",
+        "generation": "1733760843412969",
+        "size": "2216084",
+        "md5Hash": "B1cyUpSwyn5rr3IwEWt1iw=="
+      }
+    },
+    {
+      "id": "r15",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0158_full-videos_16FPS_perspective-center_take-1_trimmed-silk-cover.mp4",
+        "generation": "1733760252068995",
+        "size": "18975176",
+        "md5Hash": "CHOUMVlLJzkzGVVLte8ZmA=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0356_full-videos_16FPS_perspective-center_take-2_trimmed-silk-cover.mp4",
+        "generation": "1733760836502558",
+        "size": "19739050",
+        "md5Hash": "1KRXw2j1/I+MxoZrbeGKNQ=="
+      }
+    },
+    {
+      "id": "r16",
+      "take1": {
+        "name": "full-videos/take-1/16FPS/0008_full-videos_16FPS_perspective-center_take-1_trimmed-ball-hits-duck.mp4",
+        "generation": "1733760320067747",
+        "size": "2380386",
+        "md5Hash": "QU5NDTiwZmta73gkAUV/Ow=="
+      },
+      "take2": {
+        "name": "full-videos/take-2/16FPS/0206_full-videos_16FPS_perspective-center_take-2_trimmed-ball-hits-duck.mp4",
+        "generation": "1733760861172047",
+        "size": "2572679",
+        "md5Hash": "hD5gqvCbmRo5Igadh02J+A=="
+      }
+    }
+  ]
+}

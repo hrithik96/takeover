@@ -1,0 +1,937 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "c01",
+      "file": "clips/c01.mp4",
+      "kind": "positive",
+      "motion": "roll",
+      "target": "Small yellow marble",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 11,
+      "range_s": [
+        2.5,
+        6.0625
+      ],
+      "points": [
+        {
+          "frame": 40,
+          "t": 2.5,
+          "x": 0.461667,
+          "y": 0.076296,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "x": 0.588333,
+          "y": 0.171852,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.660417,
+          "y": 0.176296,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.7,
+          "y": 0.188889,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.704167,
+          "y": 0.188148,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.68125,
+          "y": 0.192593,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 58,
+          "t": 3.625,
+          "x": 0.629167,
+          "y": 0.204444,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 61,
+          "t": 3.8125,
+          "x": 0.550833,
+          "y": 0.220741,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 64,
+          "t": 4.0,
+          "x": 0.446667,
+          "y": 0.312593,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 67,
+          "t": 4.1875,
+          "x": 0.385,
+          "y": 0.316296,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 70,
+          "t": 4.375,
+          "x": 0.36875,
+          "y": 0.323704,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 76,
+          "t": 4.75,
+          "x": 0.4275,
+          "y": 0.337778,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 79,
+          "t": 4.9375,
+          "x": 0.502083,
+          "y": 0.357778,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 82,
+          "t": 5.125,
+          "x": 0.605833,
+          "y": 0.448148,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 85,
+          "t": 5.3125,
+          "x": 0.665417,
+          "y": 0.448889,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 91,
+          "t": 5.6875,
+          "x": 0.6625,
+          "y": 0.456296,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 94,
+          "t": 5.875,
+          "x": 0.62625,
+          "y": 0.463704,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 97,
+          "t": 6.0625,
+          "x": 0.565833,
+          "y": 0.476296,
+          "uncertainty_px": 7
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Tiny fast target moving over successive ramps. The supports are stationary. Treat turns at different heights separately from any unsupported motion."
+    },
+    {
+      "id": "c02",
+      "file": "clips/c02.mp4",
+      "kind": "negative",
+      "motion": "static",
+      "target": "Receiving glass",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The liquid rises inside a fixed glass. Negative for rigid translation."
+    },
+    {
+      "id": "c03",
+      "file": "clips/c03.mp4",
+      "kind": "positive",
+      "motion": "rotation",
+      "target": "Midpoint of silver wrench",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 62,
+      "range_s": [
+        0.25,
+        3.0625
+      ],
+      "points": [
+        {
+          "frame": 4,
+          "t": 0.25,
+          "x": 0.675,
+          "y": 0.518519,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 9,
+          "t": 0.5625,
+          "x": 0.654167,
+          "y": 0.525926,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 14,
+          "t": 0.875,
+          "x": 0.641667,
+          "y": 0.525926,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 19,
+          "t": 1.1875,
+          "x": 0.620833,
+          "y": 0.525926,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 24,
+          "t": 1.5,
+          "x": 0.6,
+          "y": 0.525926,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 29,
+          "t": 1.8125,
+          "x": 0.575,
+          "y": 0.518519,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 34,
+          "t": 2.125,
+          "x": 0.554167,
+          "y": 0.511111,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 39,
+          "t": 2.4375,
+          "x": 0.5375,
+          "y": 0.503704,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.520833,
+          "y": 0.488889,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.5125,
+          "y": 0.481481,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.508333,
+          "y": 0.481481,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.479167,
+          "y": 0.459259,
+          "uncertainty_px": 18
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The tool is carried around the edge of the turntable before a brief lateral snap. Radius is its half length. Do not infer a force from apparent attraction alone."
+    },
+    {
+      "id": "c04",
+      "file": "clips/c04.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "White domino above blue mug",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 62,
+      "range_s": [
+        2.875,
+        3.0
+      ],
+      "points": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.508333,
+          "y": 0.244444,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.508333,
+          "y": 0.288889,
+          "uncertainty_px": 15
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.504167,
+          "y": 0.392593,
+          "uncertainty_px": 19
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Edge-on rectangular target. Radius is half the projected length. Last mark is the final largely visible position above the liquid. Do not follow the splash."
+    },
+    {
+      "id": "c05",
+      "file": "clips/c05.mp4",
+      "kind": "negative",
+      "motion": "rotation",
+      "target": "Foreground smiley ball center",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 34,
+      "range_s": [
+        0.0,
+        7.5
+      ],
+      "points": [
+        {
+          "frame": 0,
+          "t": 0.0,
+          "x": 0.458333,
+          "y": 0.703704,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 64,
+          "t": 4.0,
+          "x": 0.458333,
+          "y": 0.703704,
+          "uncertainty_px": 7
+        },
+        {
+          "frame": 120,
+          "t": 7.5,
+          "x": 0.458333,
+          "y": 0.703704,
+          "uncertainty_px": 7
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The ball spins in place before a mirror. Ignore its reflection. No substantial center translation."
+    },
+    {
+      "id": "c06",
+      "file": "clips/c06.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Crumpled ball of paper",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 45,
+      "range_s": [
+        2.875,
+        3.3125
+      ],
+      "points": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.508333,
+          "y": 0.288889,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.508333,
+          "y": 0.325926,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.508333,
+          "y": 0.422222,
+          "uncertainty_px": 16
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.5125,
+          "y": 0.622222,
+          "uncertainty_px": 17
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.508333,
+          "y": 0.755556,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.504167,
+          "y": 0.762963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.5,
+          "y": 0.733333,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.5,
+          "y": 0.725926,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Short drop into bowl. Motion blur precedes contact, followed by a small rise. Track the object, excluding its reflections."
+    },
+    {
+      "id": "c07",
+      "file": "clips/c07.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Brown potato in cylindrical glass",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 74,
+      "range_s": [
+        2.8125,
+        3.0
+      ],
+      "points": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.541667,
+          "y": 0.148148,
+          "uncertainty_px": 14
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.541667,
+          "y": 0.17037,
+          "uncertainty_px": 14
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.55,
+          "y": 0.325926,
+          "uncertainty_px": 21
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.554167,
+          "y": 0.459259,
+          "uncertainty_px": 23
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Vertical drop behind glass. White glare crosses the body. Refraction and a sudden splash complicate submerged positions, so stop at the surface."
+    },
+    {
+      "id": "c08",
+      "file": "clips/c08.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Folded white napkin",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 121,
+      "range_s": [
+        2.8125,
+        3.0625
+      ],
+      "points": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.5625,
+          "y": 0.2,
+          "uncertainty_px": 31
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.558333,
+          "y": 0.274074,
+          "uncertainty_px": 28
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.554167,
+          "y": 0.548148,
+          "uncertainty_px": 19
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.55,
+          "y": 0.585185,
+          "uncertainty_px": 19
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.55,
+          "y": 0.6,
+          "uncertainty_px": 19
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Center of visible fabric during the brief drop. The upper edge initially crosses the image boundary. End before major collapse and soaking. Radius approximates half height."
+    },
+    {
+      "id": "c09",
+      "file": "clips/c09.mp4",
+      "kind": "negative",
+      "motion": "rotation",
+      "target": "Upright block",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "Illumination, shadows and apparent width change on a rotating platform. Negative for substantial translation of the block center."
+    },
+    {
+      "id": "c10",
+      "file": "clips/c10.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Small white paper ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 34,
+      "range_s": [
+        2.8125,
+        3.125
+      ],
+      "points": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.529167,
+          "y": 0.118519,
+          "uncertainty_px": 12
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.533333,
+          "y": 0.155556,
+          "uncertainty_px": 16
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.529167,
+          "y": 0.340741,
+          "uncertainty_px": 19
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.533333,
+          "y": 0.511111,
+          "uncertainty_px": 20
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.5375,
+          "y": 0.555556,
+          "uncertainty_px": 12
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.541667,
+          "y": 0.540741,
+          "uncertainty_px": 12
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Low contrast against the transparent glass. Label through the first floating position. The initial release is partly obscured by reflections."
+    },
+    {
+      "id": "c11",
+      "file": "clips/c11.mp4",
+      "kind": "ambiguous",
+      "motion": "separation",
+      "target": "Orange halves",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "A blade separates the fruit. The resulting shapes rotate apart. No unique continuous center is assigned across the cut."
+    },
+    {
+      "id": "c12",
+      "file": "clips/c12.mp4",
+      "kind": "positive",
+      "motion": "descent",
+      "target": "Round body of the black kettlebell",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 64,
+      "range_s": [
+        1.9375,
+        3.3125
+      ],
+      "points": [
+        {
+          "frame": 31,
+          "t": 1.9375,
+          "x": 0.379167,
+          "y": 0.162963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 35,
+          "t": 2.1875,
+          "x": 0.379167,
+          "y": 0.192593,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 39,
+          "t": 2.4375,
+          "x": 0.375,
+          "y": 0.22963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 41,
+          "t": 2.5625,
+          "x": 0.375,
+          "y": 0.251852,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "x": 0.375,
+          "y": 0.274074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.375,
+          "y": 0.288889,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.375,
+          "y": 0.318519,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.375,
+          "y": 0.333333,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.375,
+          "y": 0.355556,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.375,
+          "y": 0.362963,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The guided weight moves down onto a pillow as a second object descends beside it. Exclude the handle. Do not treat the guided descent as free fall."
+    },
+    {
+      "id": "c13",
+      "file": "clips/c13.mp4",
+      "kind": "negative",
+      "motion": "rotation",
+      "target": "Teapot body",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 115,
+      "range_s": [
+        0.0,
+        7.5
+      ],
+      "points": [
+        {
+          "frame": 0,
+          "t": 0.0,
+          "x": 0.516667,
+          "y": 0.451852,
+          "uncertainty_px": 13
+        },
+        {
+          "frame": 64,
+          "t": 4.0,
+          "x": 0.516667,
+          "y": 0.451852,
+          "uncertainty_px": 13
+        },
+        {
+          "frame": 120,
+          "t": 7.5,
+          "x": 0.516667,
+          "y": 0.451852,
+          "uncertainty_px": 13
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The spout moves around a nearly stationary body. Negative for substantial motion of the vessel center."
+    },
+    {
+      "id": "c14",
+      "file": "clips/c14.mp4",
+      "kind": "positive",
+      "motion": "rotation",
+      "target": "Lit match tip",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 16,
+      "range_s": [
+        0.625,
+        2.6875
+      ],
+      "points": [
+        {
+          "frame": 10,
+          "t": 0.625,
+          "x": 0.783333,
+          "y": 0.955556,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 14,
+          "t": 0.875,
+          "x": 0.716667,
+          "y": 0.933333,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 18,
+          "t": 1.125,
+          "x": 0.641667,
+          "y": 0.911111,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 22,
+          "t": 1.375,
+          "x": 0.579167,
+          "y": 0.866667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 26,
+          "t": 1.625,
+          "x": 0.525,
+          "y": 0.822222,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 29,
+          "t": 1.8125,
+          "x": 0.4875,
+          "y": 0.792593,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 31,
+          "t": 1.9375,
+          "x": 0.470833,
+          "y": 0.77037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 33,
+          "t": 2.0625,
+          "x": 0.45,
+          "y": 0.748148,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 35,
+          "t": 2.1875,
+          "x": 0.4375,
+          "y": 0.725926,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 37,
+          "t": 2.3125,
+          "x": 0.420833,
+          "y": 0.711111,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 39,
+          "t": 2.4375,
+          "x": 0.4125,
+          "y": 0.681481,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 41,
+          "t": 2.5625,
+          "x": 0.404167,
+          "y": 0.666667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "x": 0.391667,
+          "y": 0.644444,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Moving luminous tip of the rotating arm. Exclude its reflected spot on the balloon. The later rupture is a different event."
+    },
+    {
+      "id": "c15",
+      "file": "clips/c15.mp4",
+      "kind": "positive",
+      "motion": "rebound",
+      "target": "Large green exercise ball in foreground",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 4,
+      "radius_px": 96,
+      "range_s": [
+        2.0,
+        2.375
+      ],
+      "points": [
+        {
+          "frame": 32,
+          "t": 2.0,
+          "x": 0.4875,
+          "y": 0.088889,
+          "uncertainty_px": 15
+        },
+        {
+          "frame": 33,
+          "t": 2.0625,
+          "x": 0.491667,
+          "y": 0.192593,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 34,
+          "t": 2.125,
+          "x": 0.495833,
+          "y": 0.348148,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 35,
+          "t": 2.1875,
+          "x": 0.495833,
+          "y": 0.348148,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 36,
+          "t": 2.25,
+          "x": 0.495833,
+          "y": 0.2,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 37,
+          "t": 2.3125,
+          "x": 0.495833,
+          "y": 0.118519,
+          "uncertainty_px": 15
+        },
+        {
+          "frame": 38,
+          "t": 2.375,
+          "x": 0.495833,
+          "y": 0.066667,
+          "uncertainty_px": 18
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Single downward and upward pass including two near-identical contact frames. Upper edge cropped at either end. Ignore the smaller ball behind it, the floor reflection, the person and the later freeze-frame overlay."
+    }
+  ]
+}

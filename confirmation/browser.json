@@ -1,0 +1,1143 @@
+{
+  "suite": "confirmation",
+  "browser": "134.0.6998.166",
+  "html": "b57c453ce9ecdcfe3d46f2e01474edc19adc783c8ed384e85e8afcc38772a4f2",
+  "harness": "09b56568f5c39f167557956bfa63ba9fb7f9674bbd4f10b34b1ce2463b9fc8c7",
+  "localized": 0,
+  "positives": 10,
+  "controlsSelected": 1,
+  "controls": 4,
+  "ambiguousSelected": 0,
+  "ambiguous": 1,
+  "raw": {
+    "marks": 86,
+    "compared": 0,
+    "missing": 86,
+    "withinRadius": 0,
+    "withinUncertainty": 0,
+    "medianPx": null,
+    "meanPx": null
+  },
+  "forecast": {
+    "marks": 0,
+    "compared": 0,
+    "missing": 0,
+    "withinRadius": 0,
+    "withinUncertainty": 0,
+    "medianPx": null,
+    "meanPx": null
+  },
+  "results": [
+    {
+      "id": "c01",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 18,
+        "compared": 0,
+        "missing": 18,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 40,
+          "t": 2.5,
+          "radiusPx": 11,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 58,
+          "t": 3.625,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 61,
+          "t": 3.8125,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 64,
+          "t": 4,
+          "radiusPx": 11,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 67,
+          "t": 4.1875,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 70,
+          "t": 4.375,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 76,
+          "t": 4.75,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 79,
+          "t": 4.9375,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 82,
+          "t": 5.125,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 85,
+          "t": 5.3125,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 91,
+          "t": 5.6875,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 94,
+          "t": 5.875,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 97,
+          "t": 6.0625,
+          "radiusPx": 11,
+          "uncertaintyPx": 7,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "predict",
+      "ms": 720
+    },
+    {
+      "id": "c02",
+      "group": "negative",
+      "selected": false,
+      "internal": null,
+      "activity": "watch",
+      "ms": 837
+    },
+    {
+      "id": "c03",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 12,
+        "compared": 0,
+        "missing": 12,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 4,
+          "t": 0.25,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 9,
+          "t": 0.5625,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 14,
+          "t": 0.875,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 19,
+          "t": 1.1875,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 24,
+          "t": 1.5,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 29,
+          "t": 1.8125,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 34,
+          "t": 2.125,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 39,
+          "t": 2.4375,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 44,
+          "t": 2.75,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 48,
+          "t": 3,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "radiusPx": 62,
+          "uncertaintyPx": 18,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "edit",
+      "ms": 695
+    },
+    {
+      "id": "c04",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 3,
+        "compared": 0,
+        "missing": 3,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "radiusPx": 62,
+          "uncertaintyPx": 10,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "radiusPx": 62,
+          "uncertaintyPx": 15,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 48,
+          "t": 3,
+          "radiusPx": 62,
+          "uncertaintyPx": 19,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "edit",
+      "ms": 782
+    },
+    {
+      "id": "c05",
+      "group": "negative",
+      "selected": false,
+      "internal": null,
+      "activity": "watch",
+      "ms": 693
+    },
+    {
+      "id": "c06",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 8,
+        "compared": 0,
+        "missing": 8,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "radiusPx": 45,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "radiusPx": 45,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 48,
+          "t": 3,
+          "radiusPx": 45,
+          "uncertaintyPx": 16,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "radiusPx": 45,
+          "uncertaintyPx": 17,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "radiusPx": 45,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "radiusPx": 45,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "radiusPx": 45,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "radiusPx": 45,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "edit",
+      "ms": 755
+    },
+    {
+      "id": "c07",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 4,
+        "compared": 0,
+        "missing": 4,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "radiusPx": 74,
+          "uncertaintyPx": 14,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "radiusPx": 74,
+          "uncertaintyPx": 14,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "radiusPx": 74,
+          "uncertaintyPx": 21,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 48,
+          "t": 3,
+          "radiusPx": 74,
+          "uncertaintyPx": 23,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "grab",
+      "ms": 808
+    },
+    {
+      "id": "c08",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 5,
+        "compared": 0,
+        "missing": 5,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "radiusPx": 121,
+          "uncertaintyPx": 31,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "radiusPx": 121,
+          "uncertaintyPx": 28,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "radiusPx": 121,
+          "uncertaintyPx": 19,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 48,
+          "t": 3,
+          "radiusPx": 121,
+          "uncertaintyPx": 19,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "radiusPx": 121,
+          "uncertaintyPx": 19,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "grab",
+      "ms": 686
+    },
+    {
+      "id": "c09",
+      "group": "negative",
+      "selected": false,
+      "internal": null,
+      "activity": "watch",
+      "ms": 749
+    },
+    {
+      "id": "c10",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 6,
+        "compared": 0,
+        "missing": 6,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "radiusPx": 34,
+          "uncertaintyPx": 12,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "radiusPx": 34,
+          "uncertaintyPx": 16,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "radiusPx": 34,
+          "uncertaintyPx": 19,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 48,
+          "t": 3,
+          "radiusPx": 34,
+          "uncertaintyPx": 20,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "radiusPx": 34,
+          "uncertaintyPx": 12,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "radiusPx": 34,
+          "uncertaintyPx": 12,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "edit",
+      "ms": 721
+    },
+    {
+      "id": "c11",
+      "group": "ambiguous",
+      "selected": false,
+      "internal": null,
+      "activity": "edit",
+      "ms": 777
+    },
+    {
+      "id": "c12",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 10,
+        "compared": 0,
+        "missing": 10,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 31,
+          "t": 1.9375,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 35,
+          "t": 2.1875,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 39,
+          "t": 2.4375,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 41,
+          "t": 2.5625,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "radiusPx": 64,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "edit",
+      "ms": 699
+    },
+    {
+      "id": "c13",
+      "group": "negative",
+      "selected": true,
+      "internal": {
+        "kind": "glide",
+        "start": 5.0625,
+        "split": 6.25,
+        "end": 6.75,
+        "error": 0.4326094334750964,
+        "baseline": 0.4326094334750964
+      },
+      "activity": "lab",
+      "ms": 740
+    },
+    {
+      "id": "c14",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 13,
+        "compared": 0,
+        "missing": 13,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 10,
+          "t": 0.625,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 14,
+          "t": 0.875,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 18,
+          "t": 1.125,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 22,
+          "t": 1.375,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 26,
+          "t": 1.625,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 29,
+          "t": 1.8125,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 31,
+          "t": 1.9375,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 33,
+          "t": 2.0625,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 35,
+          "t": 2.1875,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 37,
+          "t": 2.3125,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 39,
+          "t": 2.4375,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 41,
+          "t": 2.5625,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "radiusPx": 16,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "edit",
+      "ms": 691
+    },
+    {
+      "id": "c15",
+      "group": "positive",
+      "selected": false,
+      "internal": null,
+      "track": {
+        "marks": 7,
+        "compared": 0,
+        "missing": 7,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "localized": false,
+      "forecast": {
+        "marks": 0,
+        "compared": 0,
+        "missing": 0,
+        "withinRadius": 0,
+        "withinUncertainty": 0,
+        "medianPx": null,
+        "meanPx": null
+      },
+      "marks": [
+        {
+          "frame": 32,
+          "t": 2,
+          "radiusPx": 96,
+          "uncertaintyPx": 15,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 33,
+          "t": 2.0625,
+          "radiusPx": 96,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 34,
+          "t": 2.125,
+          "radiusPx": 96,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 35,
+          "t": 2.1875,
+          "radiusPx": 96,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 36,
+          "t": 2.25,
+          "radiusPx": 96,
+          "uncertaintyPx": 9,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 37,
+          "t": 2.3125,
+          "radiusPx": 96,
+          "uncertaintyPx": 15,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        },
+        {
+          "frame": 38,
+          "t": 2.375,
+          "radiusPx": 96,
+          "uncertaintyPx": 18,
+          "rawPx": null,
+          "future": false,
+          "forecastPx": null
+        }
+      ],
+      "activity": "edit",
+      "ms": 371
+    }
+  ]
+}

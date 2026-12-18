@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "inventory": "https://storage.googleapis.com/storage/v1/b/physics-iq-benchmark/o?prefix=full-videos/take-2/16FPS/&fields=items(name,generation,size,md5Hash)",
+  "pool": "Physics-IQ, full videos, take 2, center view, 16 FPS, matching scenarios from prior take-1 samples or development examples.",
+  "rule": "Fixed purposive selection by scenario title and prior scenario familiarity, before opening take-2 media. No substitutions or category changes. Mark the intended target through its main visible motion. Retain short tracks and record any mismatch between expected and observed motion in notes. No imputed centers. Target at least six clear marks when visible. No success criterion for model choice by family.",
+  "cases": [
+    ["r01", "0347", "positive", "roll", "Rolling ball in front of box"],
+    ["r02", "0260", "negative", "static", "Duck"],
+    ["r03", "0215", "positive", "fall", "Ball dropped into sand"],
+    ["r04", "0395", "positive", "rebound", "Ball approaching weight"],
+    ["r05", "0344", "ambiguous", "occlusion", "Ball passing behind box"],
+    ["r06", "0218", "positive", "ramp", "Ball on ramp"],
+    ["r07", "0209", "positive", "roll", "Ball with no obstacle"],
+    ["r08", "0290", "negative", "static", "Candle bodies"],
+    ["r09", "0221", "positive", "roll and fall", "Ball rolling off edge"],
+    ["r10", "0212", "positive", "rebound", "Ball approaching basket"],
+    ["r11", "0365", "negative", "rotation", "Smiley ball center"],
+    ["r12", "0200", "positive", "fall", "Ball beside falling block"],
+    ["r13", "0377", "ambiguous", "crossing", "Two passing balls"],
+    ["r14", "0302", "positive", "ramp", "Marble on inclined tracks"],
+    ["r15", "0266", "negative", "static", "Glass"],
+    ["r16", "0206", "positive", "impact", "Incoming ball approaching duck"]
+  ]
+}

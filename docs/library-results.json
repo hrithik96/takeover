@@ -1,0 +1,350 @@
+{
+  "pool": {
+    "primary": "Try this shot",
+    "title": "Can you hit both balls?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 11.3113,
+    "renderer": "Your simulation",
+    "ms": 1297
+  },
+  "jump": {
+    "primary": "Review jump",
+    "title": "Air time · 0.43 s",
+    "flag": "Jump timing",
+    "credits": true,
+    "duration": 2.766667,
+    "renderer": "Simulated jump",
+    "ms": 1039
+  },
+  "ball": {
+    "primary": "Try a change",
+    "title": "How much less push would it take?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Photographic simulation",
+    "ms": 1529
+  },
+  "rebound": {
+    "primary": "Try a change",
+    "title": "Redirect the rebound",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 625
+  },
+  "second": {
+    "primary": "Try this shot",
+    "title": "Can you hit both balls?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 7.007,
+    "renderer": "Your simulation",
+    "ms": 894
+  },
+  "toss": {
+    "primary": "Try a change",
+    "title": "Change the flight path",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 9,
+    "renderer": "Trajectory overlay",
+    "ms": 710
+  },
+  "ramp": {
+    "primary": "Try a change",
+    "title": "How far will it climb?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 1049
+  },
+  "basket": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1467
+  },
+  "peg": {
+    "primary": "Move the peg",
+    "title": "What if the peg moved?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 20,
+    "renderer": "Your simulation",
+    "ms": 613
+  },
+  "roll": {
+    "primary": "Race the rollers",
+    "title": "Can green beat gold?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 6.2,
+    "renderer": "Your simulation",
+    "ms": 309
+  },
+  "magnet": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1007
+  },
+  "wheel": {
+    "primary": "Try a change",
+    "title": "Change the rotation rate",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 613
+  },
+  "c15": {
+    "primary": "Try a change",
+    "title": "Change the rebound",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 4,
+    "renderer": "Photographic simulation",
+    "ms": 600
+  },
+  "e09": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 940
+  },
+  "e03": {
+    "primary": "Try a change",
+    "title": "Change the downward acceleration",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Photographic simulation",
+    "ms": 936
+  },
+  "c14": {
+    "primary": "Try a change",
+    "title": "Change the rotation rate",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 613
+  },
+  "e12": {
+    "primary": "Try a change",
+    "title": "Where should it finish?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 901
+  },
+  "c12": {
+    "primary": "Try a change",
+    "title": "Change the descent",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 695
+  },
+  "e11": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1001
+  },
+  "r09": {
+    "primary": "Try a change",
+    "title": "How much less push would it take?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 846
+  },
+  "c07": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1131
+  },
+  "e18": {
+    "primary": "Try a change",
+    "title": "Change the downward acceleration",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 737
+  },
+  "c11": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1006
+  },
+  "r01": {
+    "primary": "Try a change",
+    "title": "Where should it finish?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 766
+  },
+  "c08": {
+    "primary": "Try a change",
+    "title": "Change the downward acceleration",
+    "flag": "Limited evidence",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 689
+  },
+  "e24": {
+    "primary": "Try a change",
+    "title": "Where should it finish?",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "renderer": "Trajectory overlay",
+    "ms": 719
+  },
+  "c06": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 945
+  },
+  "e16": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 955
+  },
+  "c13": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1058
+  },
+  "e04": {
+    "primary": "Try the challenge",
+    "title": "Can you stop at the right moment?",
+    "flag": "Recorded video",
+    "credits": true,
+    "duration": 6,
+    "ms": 1941
+  },
+  "c02": {
+    "primary": "Smooth slow-mo",
+    "title": "Look closer at the motion",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1724
+  },
+  "e08": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 872
+  },
+  "e19": {
+    "primary": "Smooth slow-mo",
+    "title": "Look closer at the motion",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1682
+  },
+  "e23": {
+    "primary": "Try the challenge",
+    "title": "Can you stop at the right moment?",
+    "flag": "Recorded video",
+    "credits": true,
+    "duration": 8,
+    "ms": 2064
+  },
+  "e22": {
+    "primary": "Drag through time",
+    "title": "Move time with the object",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 845
+  },
+  "e01": {
+    "primary": "Smooth slow-mo",
+    "title": "Look closer at the motion",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1587
+  },
+  "c05": {
+    "primary": "Smooth slow-mo",
+    "title": "Look closer at the motion",
+    "flag": "Original",
+    "credits": true,
+    "duration": 8,
+    "ms": 1627
+  },
+  "outdoor-slide": {
+    "primary": "Try the challenge",
+    "title": "Can you stop at the right moment?",
+    "flag": "Recorded video",
+    "credits": true,
+    "duration": 4.033333,
+    "ms": 1802
+  },
+  "outdoor-flywheel": {
+    "primary": "Try the challenge",
+    "title": "Can you stop at the right moment?",
+    "flag": "Recorded video",
+    "credits": true,
+    "duration": 6,
+    "ms": 2531
+  },
+  "outdoor-hover": {
+    "primary": "Try the challenge",
+    "title": "Can you stop at the right moment?",
+    "flag": "Recorded video",
+    "credits": true,
+    "duration": 6,
+    "ms": 3152
+  },
+  "outdoor-surge": {
+    "primary": "Try the challenge",
+    "title": "Can you stop at the right moment?",
+    "flag": "Recorded video",
+    "credits": true,
+    "duration": 6,
+    "ms": 2900
+  }
+}

@@ -1,0 +1,1398 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "r01",
+      "file": "clips/r01.mp4",
+      "kind": "positive",
+      "motion": "roll",
+      "target": "Brown ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 36,
+      "range_s": [
+        2.75,
+        3.4375
+      ],
+      "points": [
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.104167,
+          "y": 0.422222,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.1875,
+          "y": 0.422222,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.254167,
+          "y": 0.422222,
+          "uncertainty_px": 15
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.35,
+          "y": 0.422222,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.395833,
+          "y": 0.422222,
+          "uncertainty_px": 14
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.470833,
+          "y": 0.422222,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.554167,
+          "y": 0.422222,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.633333,
+          "y": 0.414815,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.7125,
+          "y": 0.414815,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.791667,
+          "y": 0.407407,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.866667,
+          "y": 0.407407,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.916667,
+          "y": 0.4,
+          "uncertainty_px": 10
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Track across the tabletop, in front of the white box. Ignore shadow and trailing blur."
+    },
+    {
+      "id": "r02",
+      "file": "clips/r02.mp4",
+      "kind": "negative",
+      "motion": "static",
+      "target": "Receiving glass",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "Red liquid fills the glass. The vessel remains stationary."
+    },
+    {
+      "id": "r03",
+      "file": "clips/r03.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Blue ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 53,
+      "range_s": [
+        2.875,
+        3.4375
+      ],
+      "points": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.533333,
+          "y": 0.237037,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.5375,
+          "y": 0.296296,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.541667,
+          "y": 0.392593,
+          "uncertainty_px": 18
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.55,
+          "y": 0.607407,
+          "uncertainty_px": 12
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.55,
+          "y": 0.533333,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.55,
+          "y": 0.577778,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.525,
+          "y": 0.607407,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.5,
+          "y": 0.6,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.4875,
+          "y": 0.6,
+          "uncertainty_px": 8
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.483333,
+          "y": 0.592593,
+          "uncertainty_px": 8
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The initial drop ends on the sand around frame 49. Include the small rebound and lateral settling. A free-fall fit over the entire interval would be inappropriate."
+    },
+    {
+      "id": "r04",
+      "file": "clips/r04.mp4",
+      "kind": "positive",
+      "motion": "rebound",
+      "target": "Gray ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 26,
+      "range_s": [
+        2.75,
+        4.25
+      ],
+      "points": [
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.1625,
+          "y": 0.362963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.229167,
+          "y": 0.37037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.2875,
+          "y": 0.377778,
+          "uncertainty_px": 12
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.3625,
+          "y": 0.385185,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.404167,
+          "y": 0.392593,
+          "uncertainty_px": 13
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.4625,
+          "y": 0.4,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.525,
+          "y": 0.407407,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.579167,
+          "y": 0.407407,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.5375,
+          "y": 0.414815,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.495833,
+          "y": 0.422222,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.4625,
+          "y": 0.42963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.4375,
+          "y": 0.437037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 56,
+          "t": 3.5,
+          "x": 0.4125,
+          "y": 0.444444,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 57,
+          "t": 3.5625,
+          "x": 0.383333,
+          "y": 0.451852,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 58,
+          "t": 3.625,
+          "x": 0.358333,
+          "y": 0.451852,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 59,
+          "t": 3.6875,
+          "x": 0.329167,
+          "y": 0.459259,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 60,
+          "t": 3.75,
+          "x": 0.3,
+          "y": 0.466667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 61,
+          "t": 3.8125,
+          "x": 0.270833,
+          "y": 0.466667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 62,
+          "t": 3.875,
+          "x": 0.245833,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 63,
+          "t": 3.9375,
+          "x": 0.225,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 64,
+          "t": 4.0,
+          "x": 0.2,
+          "y": 0.481481,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 65,
+          "t": 4.0625,
+          "x": 0.179167,
+          "y": 0.481481,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 66,
+          "t": 4.125,
+          "x": 0.154167,
+          "y": 0.481481,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 67,
+          "t": 4.1875,
+          "x": 0.129167,
+          "y": 0.481481,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 68,
+          "t": 4.25,
+          "x": 0.104167,
+          "y": 0.488889,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The ball reverses horizontal direction near the black weight around frame 51. Ignore the broad shadow and follow the same ball back toward the left edge."
+    },
+    {
+      "id": "r05",
+      "file": "clips/r05.mp4",
+      "kind": "ambiguous",
+      "motion": "occlusion",
+      "target": "Ball passing behind box",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The trajectory is interrupted by the opaque box. Do not interpret inferred locations during the gap as observations."
+    },
+    {
+      "id": "r06",
+      "file": "clips/r06.mp4",
+      "kind": "positive",
+      "motion": "ramp",
+      "target": "Lime ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 31,
+      "range_s": [
+        2.8125,
+        3.4375
+      ],
+      "points": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.0875,
+          "y": 0.377778,
+          "uncertainty_px": 15
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.220833,
+          "y": 0.362963,
+          "uncertainty_px": 30
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.341667,
+          "y": 0.355556,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.408333,
+          "y": 0.348148,
+          "uncertainty_px": 17
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.516667,
+          "y": 0.333333,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.608333,
+          "y": 0.281481,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.683333,
+          "y": 0.2,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.758333,
+          "y": 0.17037,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.820833,
+          "y": 0.125926,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.870833,
+          "y": 0.081481,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.908333,
+          "y": 0.059259,
+          "uncertainty_px": 10
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The ball rolls up the ramp and disappears at the upper-right edge. No full return along the ramp is visible in this take. Frame 46 has a double image. Its stronger lobe is used with increased uncertainty."
+    },
+    {
+      "id": "r07",
+      "file": "clips/r07.mp4",
+      "kind": "positive",
+      "motion": "roll",
+      "target": "Orange ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 26,
+      "range_s": [
+        2.8125,
+        3.8125
+      ],
+      "points": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.066667,
+          "y": 0.348148,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.116667,
+          "y": 0.355556,
+          "uncertainty_px": 13
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.195833,
+          "y": 0.362963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.229167,
+          "y": 0.362963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.291667,
+          "y": 0.37037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.354167,
+          "y": 0.37037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.4125,
+          "y": 0.37037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.475,
+          "y": 0.377778,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.533333,
+          "y": 0.377778,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.583333,
+          "y": 0.377778,
+          "uncertainty_px": 12
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.633333,
+          "y": 0.377778,
+          "uncertainty_px": 12
+        },
+        {
+          "frame": 56,
+          "t": 3.5,
+          "x": 0.683333,
+          "y": 0.377778,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 57,
+          "t": 3.5625,
+          "x": 0.7375,
+          "y": 0.377778,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 58,
+          "t": 3.625,
+          "x": 0.7875,
+          "y": 0.377778,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 59,
+          "t": 3.6875,
+          "x": 0.841667,
+          "y": 0.377778,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 60,
+          "t": 3.75,
+          "x": 0.891667,
+          "y": 0.37037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 61,
+          "t": 3.8125,
+          "x": 0.941667,
+          "y": 0.37037,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The ball moves across the table without touching the stationary balls. End before the right edge clips the target."
+    },
+    {
+      "id": "r08",
+      "file": "clips/r08.mp4",
+      "kind": "negative",
+      "motion": "static",
+      "target": "Candle shafts",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The flame moves slightly. The candle bodies remain stationary."
+    },
+    {
+      "id": "r09",
+      "file": "clips/r09.mp4",
+      "kind": "positive",
+      "motion": "roll and fall",
+      "target": "Pale gray ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 27,
+      "range_s": [
+        2.5,
+        3.375
+      ],
+      "points": [
+        {
+          "frame": 40,
+          "t": 2.5,
+          "x": 0.0875,
+          "y": 0.814815,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 41,
+          "t": 2.5625,
+          "x": 0.1625,
+          "y": 0.814815,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 42,
+          "t": 2.625,
+          "x": 0.241667,
+          "y": 0.814815,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 43,
+          "t": 2.6875,
+          "x": 0.316667,
+          "y": 0.814815,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 44,
+          "t": 2.75,
+          "x": 0.3875,
+          "y": 0.814815,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.458333,
+          "y": 0.814815,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.516667,
+          "y": 0.807407,
+          "uncertainty_px": 15
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.6,
+          "y": 0.8,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.6375,
+          "y": 0.8,
+          "uncertainty_px": 15
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.7,
+          "y": 0.792593,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.754167,
+          "y": 0.785185,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.8125,
+          "y": 0.785185,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.866667,
+          "y": 0.777778,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.916667,
+          "y": 0.77037,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.9625,
+          "y": 0.762963,
+          "uncertainty_px": 11
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The roll is visible. At the table edge the ball leaves the field too quickly to label a separate falling interval. Low contrast and a soft shadow increase uncertainty."
+    },
+    {
+      "id": "r10",
+      "file": "clips/r10.mp4",
+      "kind": "positive",
+      "motion": "rebound",
+      "target": "Orange ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 96,
+      "range_s": [
+        2.8125,
+        3.375
+      ],
+      "points": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.520833,
+          "y": 0.081481,
+          "uncertainty_px": 16
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.520833,
+          "y": 0.118519,
+          "uncertainty_px": 16
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.520833,
+          "y": 0.222222,
+          "uncertainty_px": 12
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.525,
+          "y": 0.303704,
+          "uncertainty_px": 21
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.525,
+          "y": 0.422222,
+          "uncertainty_px": 25
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.529167,
+          "y": 0.540741,
+          "uncertainty_px": 27
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.525,
+          "y": 0.555556,
+          "uncertainty_px": 28
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.525,
+          "y": 0.503704,
+          "uncertainty_px": 22
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.529167,
+          "y": 0.481481,
+          "uncertainty_px": 19
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.529167,
+          "y": 0.511111,
+          "uncertainty_px": 23
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The ball enters a lattice basket. The top arc, handle opening and lattice reveal a small rebound. From frame 49 the body is partly hidden. Estimate its center from visible circular extent at the measured radius, with increased uncertainty."
+    },
+    {
+      "id": "r11",
+      "file": "clips/r11.mp4",
+      "kind": "negative",
+      "motion": "static",
+      "target": "Glass and dispenser",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "The liquid changes color as the glass fills. Both vessels stay put."
+    },
+    {
+      "id": "r12",
+      "file": "clips/r12.mp4",
+      "kind": "positive",
+      "motion": "fall",
+      "target": "Brown ball on left",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 37,
+      "range_s": [
+        2.875,
+        3.25
+      ],
+      "points": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.2875,
+          "y": 0.148148,
+          "uncertainty_px": 11
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.291667,
+          "y": 0.266667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.295833,
+          "y": 0.37037,
+          "uncertainty_px": 35
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.308333,
+          "y": 0.637037,
+          "uncertainty_px": 22
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.308333,
+          "y": 0.688889,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.308333,
+          "y": 0.659259,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.308333,
+          "y": 0.666667,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "Follow the ball, excluding the falling red block. The first sample is near release. Frame 48 has a double exposure and uses the stronger upper image with high uncertainty. The last frames show compression and a slight rise on the soft landing. The unsupported drop alone is shorter than six frames."
+    },
+    {
+      "id": "r13",
+      "file": "clips/r13.mp4",
+      "kind": "ambiguous",
+      "motion": "crossing",
+      "target": "Two passing balls",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [],
+      "notes": "Two moving targets pass at different image heights. No single primary trajectory or collision is assumed."
+    },
+    {
+      "id": "r14",
+      "file": "clips/r14.mp4",
+      "kind": "positive",
+      "motion": "ramp",
+      "target": "Small yellow marble",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 11,
+      "range_s": [
+        2.875,
+        4.375
+      ],
+      "points": [
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.4075,
+          "y": 0.024444,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.460833,
+          "y": 0.074074,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.4925,
+          "y": 0.060741,
+          "uncertainty_px": 10
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.530417,
+          "y": 0.093333,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.57375,
+          "y": 0.204444,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.5925,
+          "y": 0.207407,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.604583,
+          "y": 0.207407,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.610417,
+          "y": 0.207407,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.614583,
+          "y": 0.207407,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.614167,
+          "y": 0.207407,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 56,
+          "t": 3.5,
+          "x": 0.610833,
+          "y": 0.207407,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 57,
+          "t": 3.5625,
+          "x": 0.605417,
+          "y": 0.20963,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 58,
+          "t": 3.625,
+          "x": 0.597083,
+          "y": 0.211111,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 59,
+          "t": 3.6875,
+          "x": 0.585417,
+          "y": 0.213333,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 60,
+          "t": 3.75,
+          "x": 0.57125,
+          "y": 0.216296,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 61,
+          "t": 3.8125,
+          "x": 0.552917,
+          "y": 0.220741,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 62,
+          "t": 3.875,
+          "x": 0.533333,
+          "y": 0.223704,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 63,
+          "t": 3.9375,
+          "x": 0.510417,
+          "y": 0.228889,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 64,
+          "t": 4.0,
+          "x": 0.482917,
+          "y": 0.245926,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 65,
+          "t": 4.0625,
+          "x": 0.460833,
+          "y": 0.302963,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 66,
+          "t": 4.125,
+          "x": 0.44375,
+          "y": 0.348889,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 67,
+          "t": 4.1875,
+          "x": 0.44375,
+          "y": 0.345185,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 68,
+          "t": 4.25,
+          "x": 0.447917,
+          "y": 0.368148,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 69,
+          "t": 4.3125,
+          "x": 0.46,
+          "y": 0.382222,
+          "uncertainty_px": 6
+        },
+        {
+          "frame": 70,
+          "t": 4.375,
+          "x": 0.47375,
+          "y": 0.392593,
+          "uncertainty_px": 6
+        }
+      ],
+      "occluded_s": [],
+      "notes": "A low-contrast marble approaches an inclined support, reverses around frames 54 and 55, then drops into the short purple channel. The radius is only about four pixels at analysis resolution."
+    },
+    {
+      "id": "r15",
+      "file": "clips/r15.mp4",
+      "kind": "negative",
+      "motion": "occlusion",
+      "target": "Painted teapot body",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": null,
+      "range_s": null,
+      "points": [],
+      "occluded_s": [
+        [
+          3.5,
+          7.9375
+        ]
+      ],
+      "notes": "Moving fabric hides the stationary teapot. Do not attribute fabric motion to the covered object."
+    },
+    {
+      "id": "r16",
+      "file": "clips/r16.mp4",
+      "kind": "positive",
+      "motion": "impact",
+      "target": "Brown ball",
+      "width": 960,
+      "height": 540,
+      "fps": 16,
+      "duration_s": 8,
+      "radius_px": 26,
+      "range_s": [
+        2.8125,
+        4.25
+      ],
+      "points": [
+        {
+          "frame": 45,
+          "t": 2.8125,
+          "x": 0.141667,
+          "y": 0.355556,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 46,
+          "t": 2.875,
+          "x": 0.195833,
+          "y": 0.362963,
+          "uncertainty_px": 13
+        },
+        {
+          "frame": 47,
+          "t": 2.9375,
+          "x": 0.279167,
+          "y": 0.37037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 48,
+          "t": 3.0,
+          "x": 0.316667,
+          "y": 0.37037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 49,
+          "t": 3.0625,
+          "x": 0.379167,
+          "y": 0.377778,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 50,
+          "t": 3.125,
+          "x": 0.441667,
+          "y": 0.385185,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 51,
+          "t": 3.1875,
+          "x": 0.508333,
+          "y": 0.392593,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 52,
+          "t": 3.25,
+          "x": 0.570833,
+          "y": 0.4,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 53,
+          "t": 3.3125,
+          "x": 0.633333,
+          "y": 0.407407,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 54,
+          "t": 3.375,
+          "x": 0.691667,
+          "y": 0.407407,
+          "uncertainty_px": 13
+        },
+        {
+          "frame": 55,
+          "t": 3.4375,
+          "x": 0.716667,
+          "y": 0.414815,
+          "uncertainty_px": 13
+        },
+        {
+          "frame": 56,
+          "t": 3.5,
+          "x": 0.7375,
+          "y": 0.422222,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 57,
+          "t": 3.5625,
+          "x": 0.758333,
+          "y": 0.42963,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 58,
+          "t": 3.625,
+          "x": 0.775,
+          "y": 0.437037,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 59,
+          "t": 3.6875,
+          "x": 0.8,
+          "y": 0.444444,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 60,
+          "t": 3.75,
+          "x": 0.820833,
+          "y": 0.451852,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 61,
+          "t": 3.8125,
+          "x": 0.841667,
+          "y": 0.459259,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 62,
+          "t": 3.875,
+          "x": 0.858333,
+          "y": 0.466667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 63,
+          "t": 3.9375,
+          "x": 0.875,
+          "y": 0.466667,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 64,
+          "t": 4.0,
+          "x": 0.891667,
+          "y": 0.474074,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 65,
+          "t": 4.0625,
+          "x": 0.908333,
+          "y": 0.481481,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 66,
+          "t": 4.125,
+          "x": 0.920833,
+          "y": 0.488889,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 67,
+          "t": 4.1875,
+          "x": 0.933333,
+          "y": 0.488889,
+          "uncertainty_px": 9
+        },
+        {
+          "frame": 68,
+          "t": 4.25,
+          "x": 0.95,
+          "y": 0.496296,
+          "uncertainty_px": 9
+        }
+      ],
+      "occluded_s": [],
+      "notes": "The incoming ball nudges the yellow duck and continues to the right. Ignore the secondary motion of the duck. The objects briefly overlap in projection."
+    }
+  ]
+}

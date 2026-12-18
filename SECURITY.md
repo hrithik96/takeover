@@ -1,0 +1,11 @@
+# Local processing and security
+
+The player opens the selected file with a browser object URL. Its demultiplexer reads a local buffer. The worker receives downsampled RGBA frames and timestamps. The player has no analytics, cloud inference, remote media, service worker, persistent database or training upload. Attribution links open external pages only when followed.
+
+The built page pins the inline script by SHA-256 and uses a content security policy with no default sources or network connections. Blob workers and video URLs, embedded images and inline styles are allowed. Use a trusted standalone file. A modified distribution can change its own policy. When hosting, use HTTPS, keep third-party scripts out, serve the HTML without injection and consider a response header with `frame-ancestors 'none'`. A host can log requests for the page.
+
+**Clear** pauses playback, stops the worker and loops, revokes the video URL, clears reference and preview canvases, releases render resources and drops app references. Browser caches, decoder memory, graphics memory and swap are outside this guarantee. Clearing the page does not erase the original file or downloaded CSV, JPEG and WebM files. JPEG study sheets and replay exports contain visible video frames. Built-in comparisons carry source credits. Private comparisons use a generic title and exclude the input filename and audio. The optional Apple Vision command writes pose data to the output you specify. Treat it as private.
+
+The player accepts up to 60 MiB per input and rejects unusable dimensions. The fast decoder bounds returned RGBA samples at 85 million bytes, not total memory. Other allocations include the input, worker copies, playback buffers, canvases and GPU resources. Large or malformed media can still cause memory pressure. Use an updated browser. Avoid playing untrusted files in a privileged browser profile.
+
+The optional dataset retrieval commands contact the listed public media hosts. They are separate from the player. They do not send user footage. Use only trusted manifests and verify hashes before decoding. Do not attach personal clips to public issues. For a vulnerability, use the repository's private reporting channel when enabled. Until one exists, share a minimal synthetic reproduction privately with the maintainer.

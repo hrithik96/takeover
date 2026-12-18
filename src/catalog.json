@@ -1,0 +1,174 @@
+{
+  "pool": {
+    "action": "Aim and shoot",
+    "kind": "Simulate"
+  },
+  "second": {
+    "action": "Aim and shoot",
+    "kind": "Simulate"
+  },
+  "jump": {
+    "action": "Change jump height",
+    "kind": "Simulate"
+  },
+  "peg": {
+    "action": "Move the peg",
+    "kind": "Simulate"
+  },
+  "roll": {
+    "action": "Race the rollers",
+    "kind": "Simulate"
+  },
+  "ball": {
+    "action": "Change the roll",
+    "kind": "Simulate"
+  },
+  "wheel": {
+    "action": "Adjust the rotation",
+    "kind": "Path"
+  },
+  "basket": {
+    "action": "Follow the drop",
+    "kind": "Review"
+  },
+  "magnet": {
+    "action": "Scrub the attraction",
+    "kind": "Review"
+  },
+  "toss": {
+    "action": "Redirect the toss",
+    "kind": "Path"
+  },
+  "ramp": {
+    "action": "Change the push",
+    "kind": "Path"
+  },
+  "rebound": {
+    "action": "Redirect the rebound",
+    "kind": "Path"
+  },
+  "c15": {
+    "action": "Change the rebound",
+    "kind": "Simulate"
+  },
+  "e09": {
+    "action": "Stir particles",
+    "kind": "Review",
+    "tool": "stir"
+  },
+  "e03": {
+    "action": "Adjust the fall",
+    "kind": "Simulate"
+  },
+  "c14": {
+    "action": "Swing the match",
+    "kind": "Path"
+  },
+  "e12": {
+    "action": "Move the endpoint",
+    "kind": "Path"
+  },
+  "c12": {
+    "action": "Slow the descent",
+    "kind": "Path"
+  },
+  "e11": {
+    "action": "Follow the mug",
+    "kind": "Review"
+  },
+  "r09": {
+    "action": "Change the roll",
+    "kind": "Path"
+  },
+  "c07": {
+    "action": "Follow the splash",
+    "kind": "Review"
+  },
+  "e18": {
+    "action": "Adjust the fall",
+    "kind": "Path"
+  },
+  "c11": {
+    "action": "Scrub the cut",
+    "kind": "Review"
+  },
+  "r01": {
+    "action": "Move the endpoint",
+    "kind": "Path"
+  },
+  "c08": {
+    "action": "Adjust the fall",
+    "kind": "Path"
+  },
+  "e24": {
+    "action": "Move the endpoint",
+    "kind": "Path"
+  },
+  "c06": {
+    "action": "Follow the paper",
+    "kind": "Review"
+  },
+  "e16": {
+    "action": "Study the impact",
+    "kind": "Review"
+  },
+  "c13": {
+    "action": "Scrub the spin",
+    "kind": "Review"
+  },
+  "e04": {
+    "action": "Choose the cut",
+    "kind": "Review"
+  },
+  "c02": {
+    "action": "Slow the pour",
+    "kind": "Review",
+    "tool": "smooth"
+  },
+  "e08": {
+    "action": "Replay the crush",
+    "kind": "Review"
+  },
+  "e19": {
+    "action": "Study the spin",
+    "kind": "Review",
+    "tool": "smooth"
+  },
+  "e23": {
+    "action": "Choose the cut",
+    "kind": "Review"
+  },
+  "e22": {
+    "action": "Scrub the fall",
+    "kind": "Review"
+  },
+  "e01": {
+    "action": "Slow the flicker",
+    "kind": "Review",
+    "tool": "smooth"
+  },
+  "c05": {
+    "action": "Compare frames",
+    "kind": "Review"
+  },
+  "outdoor-slide": {
+    "action": "Track the skater",
+    "kind": "Review",
+    "tool": "track"
+  },
+  "outdoor-flywheel": {
+    "action": "Study the rotation",
+    "kind": "Review",
+    "tool": "smooth"
+  },
+  "outdoor-hover": {
+    "action": "Slow the wingbeat",
+    "kind": "Review",
+    "tool": "smooth"
+  },
+  "outdoor-surge": {
+    "action": "Trace the water",
+    "kind": "Review",
+    "tool": "stir"
+  }
+}
