@@ -41,7 +41,8 @@
    ctx.drawImage(layer,left,0);ctx.clip(front);
    // Leave a visible gap even when foreshortening hides the normal rest
    // distance. The stroke function drops this offset before acceleration.
-   drawCue(ctx,reg,layout,turn.angle,turn.power,turn.side,t,.07+.93*pull);
+   const rest=sampleId==='second' ? .105 : .07;
+   drawCue(ctx,reg,layout,turn.angle,turn.power,turn.side,t,rest+(1-rest)*pull);
    ctx.restore();return true;
   }};
  };

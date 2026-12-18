@@ -13,3 +13,5 @@ The mask stays at its original coordinates. It applies only to centre hits withi
 ## Verification
 
 Run `node tests/bridge.cjs` with Playwright and Chrome available. The test decodes both bundled videos offline. It checks the isolated foreground around each original ball, compares a patch on the hand with the recording, tests rest clearance and compares the contact region to the ordinary cue raster. It also checks disappearance after follow-through and rejection of mismatched samples, off-axis shots, spin and a moved striker. These are pixel and registration checks, not a validation of real-world shot physics or a general hand detector.
+
+The long shot adds about 8 mm of draw at rest to preserve a two-pixel clearance around the detected striker across browsers. The added distance disappears before the forward stroke. At contact the test requires the same pixel coverage above half opacity with and without the hand mask. Individual channel values can differ by at most 2 out of 255 to allow for canvas rounding.

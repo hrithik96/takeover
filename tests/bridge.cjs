@@ -38,20 +38,25 @@ const {chromium}=require('playwright');
      const n=4*(w*j+i)+c;handError=Math.max(handError,Math.abs(hit[n]-img.data[n]));
     }
     clear();cue(out,reg,reg.layout,turn.angle,turn.power,0,0);const bare=pixels();
-    const [x,y,r]=s.balls[0];let tipError=0,near=0,early=0;
+    const [x,y,r]=s.balls[0];let tipError=0,near=0,early=0,contactMismatch=0;
     for(let j=Math.floor(y-r*2);j<y+r*2;j++)for(let i=Math.floor(x-r*2);i<x+r*2;i++){
      const n=4*(w*j+i);
      if(Math.hypot(i-x,j-y)>r*1.9)continue;
      if(aimed[n+3]>128&&Math.hypot(i-x,j-y)<r+2)early++;
      if(bare[n+3]>128&&Math.hypot(i-x,j-y)<r+2)near++;
+     if((bare[n+3]>128)!==(hit[n+3]>128))contactMismatch++;
      for(let k=n;k<n+4;k++)tipError=Math.max(tipError,Math.abs(hit[k]-bare[k]));
     }
     clear();draw(.23);const removed=!pixels().some(Boolean);
-    return {residue,handError,near,early,tipError,rejected,removed};
+    return {residue,handError,near,early,tipError,contactMismatch,rejected,removed};
    },{id,time,bytes});
    console.log(id,result);
    assert.equal(result.residue,0);assert.equal(result.handError,0);assert.ok(result.near>0);
-   assert.equal(result.early,0);assert.equal(result.tipError,0);assert.ok(result.rejected&&result.removed);
+   assert.equal(result.early,0);
+   assert.equal(result.contactMismatch,0,'The bridge must preserve the cue contact silhouette');
+   // A clipped canvas and an unclipped canvas can round edge colors differently.
+   assert.ok(result.tipError<=2,'Contact channels differ by more than 2/255');
+   assert.ok(result.rejected&&result.removed);
   }
  }finally{await browser.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});
