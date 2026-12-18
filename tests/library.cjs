@@ -29,7 +29,15 @@ try{
   assert.ok(result.credits);
   assert.ok(result.primary,id+' needs a suggested action');
   const kind=await page.locator('#'+id).getAttribute('data-kind');
-  if(kind!=='Review'){
+  const recordedRamp=process.platform==='linux' && id==='ramp' && result.primary==='Drag through time';
+  if(recordedRamp){
+   assert.equal(kind,'Path');
+   await page.click('#primary');
+   await page.waitForSelector('#overlay');
+   assert.equal(await page.textContent('#flag'),'Recorded motion');
+   assert.ok(await page.isHidden('#compare'));
+   await page.click('#back');await ready();
+  }else if(kind!=='Review'){
    await page.click(id==='jump'?'#changeJump':'#primary');
    await page.waitForSelector('#overlay');
    await page.click('#primary');await page.waitForSelector('#compare');

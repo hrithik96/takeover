@@ -86,6 +86,6 @@ The optional `Takeover-Studio-fixtures.zip` contains twelve additional 4K Physic
 
 ## Browser differences
 
-On the first Linux CI run, Chrome 158.0.8127.88 offered **Drag through time** for **Uphill return**. On macOS, Chrome 134.0.6998.166 offered a trajectory overlay. The two environments differ in both browser version and platform. We have not isolated the cause. Library categories describe the evaluated examples. Check the action shown after opening the clip.
+On the first Linux CI run, Chrome 158.0.8127.88 offered **Drag through time** for **Uphill return**. On macOS, Chrome 134.0.6998.166 offered a trajectory overlay. Chrome for Testing 134.0.6998.165 on Linux also offered recorded scrubbing. We have not isolated the cause. Library categories describe the evaluated examples. Check the action shown after opening the clip.
 
-Run `node tests/compatibility.cjs` after building to check the action in your installed Chrome. It exercises the selected ramp action and requires recorded scrubbing on **Magnet**. CI also checks privacy and interaction in current Chrome. The full regression suite uses a fixed Chrome for Testing build in CI to measure changes against a consistent browser. Use an up-to-date browser for personal files.
+Run `node tests/compatibility.cjs` after building to check the action in your installed Chrome. It exercises the selected ramp action and requires recorded scrubbing on **Magnet**. CI runs the full suite in current Chrome. If Linux Chrome declines the ramp model, tests require actual recorded scrubbing and use **Rebound** for the drag-and-compare exercise. The FFmpeg test independently requires the ramp model to predict the turn within 0.1 seconds of 3.56 seconds. Use an up-to-date browser for personal files.
