@@ -204,7 +204,14 @@ function decode(buffer,{config,samples},{wanted,last},width,height,signal,onProg
       try {
         if (done || !wanted.has(frame.timestamp)) return;
         const t=wanted.get(frame.timestamp);
-        check(frame.displayWidth===config.codedWidth && frame.displayHeight===config.codedHeight);
+        // The MP4 sample entry describes visible pixels. Browsers may also
+        // apply the pixel aspect ratio to displayWidth (624 becomes 626 in
+        // Rolling racers). The destination canvas already sets the display ratio.
+        const rect=frame.visibleRect;
+        check(rect && rect.width===config.codedWidth && rect.height===config.codedHeight);
+        check(frame.displayWidth>0 && frame.displayHeight>0 &&
+              Math.max(frame.displayWidth,frame.displayHeight)<=4096 &&
+              frame.displayWidth*frame.displayHeight<=4096*2304);
         ctx.drawImage(frame,0,0,width,height);
         const {data}=ctx.getImageData(0,0,width,height);
         frames.push({width,height,data,t});

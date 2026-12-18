@@ -49,6 +49,24 @@ const {chromium} = require('playwright');
       }
       console.log(path.basename(file),info.times.length,'frames in',info.ms,'ms');
     }
+    // Reproduce a display-size correction even on platforms that ignore
+    // pixel aspect metadata. Preserve the actual VideoFrame and pixel data.
+    await input.setInputFiles(examples[1]);
+    const aspect=await page.evaluate(async()=>{
+      const file=document.querySelector('input').files[0];
+      const sample=()=>decodeSamples(file,{width:320,height:180,limit:1,hz:24});
+      const proto=VideoFrame.prototype;
+      const original=Object.getOwnPropertyDescriptor(proto,'displayWidth');
+      try {
+        const width=value=>Object.defineProperty(proto,'displayWidth',{configurable:true,get:()=>value});
+        width(626);
+        const corrected=await sample();
+        width(4097);
+        const oversized=await sample();
+        return [corrected?.length>0,oversized===null];
+      } finally { Object.defineProperty(proto,'displayWidth',original); }
+    });
+    assert.deepEqual(aspect,[true,true],'Allow aspect correction but enforce dimension limits');
     // Compare actual pixels with an independent video-element seek on
     // B-frames. Seek just inside each frame to avoid rounding at boundaries.
     await input.setInputFiles(examples[0]);

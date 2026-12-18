@@ -9,7 +9,7 @@
   "scripts": {
     "build": "node tools/build.cjs",
     "test": "node tools/test.cjs",
-    "test:browser": "npm run build && node tests/browser.cjs && node tests/privacy.cjs && node tests/decode.cjs && node tests/roundQA.cjs && node tests/ghost.cjs && node tests/served.cjs && node tests/bridge.cjs && node tests/pointui.cjs && node tests/slowui.cjs && node tests/studio.cjs && node tests/reactionui.cjs && node tests/library.cjs && node tests/tetherui.cjs && node tests/experience.cjs",
+    "test:browser": "npm run build && node tools/browser-tests.cjs",
     "test:media": "node tests/ramp.cjs --video && node tests/flow.cjs --real && node tests/interpolate.cjs --real && node tests/field.cjs --real gallery/e09.mp4",
     "verify": "npm run build && node tools/verify.cjs",
     "test:fixtures": "node tests/tracks.cjs --real && node tests/photoplay.cjs --real && node tests/grab-tests.cjs --real",

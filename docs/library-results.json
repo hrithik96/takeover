@@ -6,7 +6,7 @@
     "credits": true,
     "duration": 11.3113,
     "renderer": "Your simulation",
-    "ms": 1205
+    "ms": 1214
   },
   "jump": {
     "primary": "Review jump",
@@ -24,7 +24,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Photographic simulation",
-    "ms": 1365
+    "ms": 1374
   },
   "rebound": {
     "primary": "Try a change",
@@ -33,7 +33,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 558
+    "ms": 566
   },
   "second": {
     "primary": "Try this shot",
@@ -42,7 +42,7 @@
     "credits": true,
     "duration": 7.007,
     "renderer": "Your simulation",
-    "ms": 829
+    "ms": 854
   },
   "toss": {
     "primary": "Try a change",
@@ -51,7 +51,7 @@
     "credits": true,
     "duration": 9,
     "renderer": "Trajectory overlay",
-    "ms": 679
+    "ms": 663
   },
   "ramp": {
     "primary": "Try a change",
@@ -60,7 +60,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 908
+    "ms": 917
   },
   "basket": {
     "primary": "Drag through time",
@@ -68,7 +68,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1527
+    "ms": 1334
   },
   "peg": {
     "primary": "Move the peg",
@@ -77,7 +77,7 @@
     "credits": true,
     "duration": 20,
     "renderer": "Your simulation",
-    "ms": 692
+    "ms": 484
   },
   "roll": {
     "primary": "Race the rollers",
@@ -86,7 +86,7 @@
     "credits": true,
     "duration": 6.2,
     "renderer": "Your simulation",
-    "ms": 326
+    "ms": 290
   },
   "magnet": {
     "primary": "Drag through time",
@@ -94,7 +94,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1039
+    "ms": 941
   },
   "wheel": {
     "primary": "Try a change",
@@ -103,7 +103,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 678
+    "ms": 575
   },
   "c15": {
     "primary": "Try a change",
@@ -112,7 +112,7 @@
     "credits": true,
     "duration": 4,
     "renderer": "Photographic simulation",
-    "ms": 664
+    "ms": 584
   },
   "e09": {
     "primary": "Drag through time",
@@ -120,7 +120,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 966
+    "ms": 866
   },
   "e03": {
     "primary": "Try a change",
@@ -129,7 +129,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Photographic simulation",
-    "ms": 825
+    "ms": 834
   },
   "c14": {
     "primary": "Try a change",
@@ -138,7 +138,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 559
+    "ms": 541
   },
   "e12": {
     "primary": "Try a change",
@@ -147,7 +147,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 884
+    "ms": 809
   },
   "c12": {
     "primary": "Try a change",
@@ -156,7 +156,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 675
+    "ms": 583
   },
   "e11": {
     "primary": "Drag through time",
@@ -164,7 +164,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1067
+    "ms": 916
   },
   "r09": {
     "primary": "Try a change",
@@ -173,7 +173,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 923
+    "ms": 732
   },
   "c07": {
     "primary": "Drag through time",
@@ -181,7 +181,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1032
+    "ms": 951
   },
   "e18": {
     "primary": "Try a change",
@@ -190,7 +190,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 619
+    "ms": 549
   },
   "c11": {
     "primary": "Drag through time",
@@ -198,7 +198,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 981
+    "ms": 909
   },
   "r01": {
     "primary": "Try a change",
@@ -207,7 +207,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 809
+    "ms": 707
   },
   "c08": {
     "primary": "Try a change",
@@ -216,7 +216,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 716
+    "ms": 668
   },
   "e24": {
     "primary": "Try a change",
@@ -225,7 +225,7 @@
     "credits": true,
     "duration": 8,
     "renderer": "Trajectory overlay",
-    "ms": 759
+    "ms": 709
   },
   "c06": {
     "primary": "Drag through time",
@@ -233,7 +233,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 949
+    "ms": 925
   },
   "e16": {
     "primary": "Drag through time",
@@ -241,7 +241,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 941
+    "ms": 958
   },
   "c13": {
     "primary": "Drag through time",
@@ -249,7 +249,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1068
+    "ms": 1033
   },
   "e04": {
     "primary": "Try the challenge",
@@ -257,7 +257,7 @@
     "flag": "Recorded video",
     "credits": true,
     "duration": 6,
-    "ms": 2417
+    "ms": 1916
   },
   "c02": {
     "primary": "Smooth slow-mo",
@@ -265,7 +265,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1765
+    "ms": 1728
   },
   "e08": {
     "primary": "Drag through time",
@@ -273,7 +273,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 867
+    "ms": 865
   },
   "e19": {
     "primary": "Smooth slow-mo",
@@ -281,7 +281,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1716
+    "ms": 1697
   },
   "e23": {
     "primary": "Try the challenge",
@@ -289,7 +289,7 @@
     "flag": "Recorded video",
     "credits": true,
     "duration": 8,
-    "ms": 2026
+    "ms": 2061
   },
   "e22": {
     "primary": "Drag through time",
@@ -297,7 +297,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 850
+    "ms": 849
   },
   "e01": {
     "primary": "Smooth slow-mo",
@@ -305,7 +305,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1599
+    "ms": 1578
   },
   "c05": {
     "primary": "Smooth slow-mo",
@@ -313,7 +313,7 @@
     "flag": "Original",
     "credits": true,
     "duration": 8,
-    "ms": 1610
+    "ms": 1612
   },
   "outdoor-slide": {
     "primary": "Try the challenge",
@@ -321,7 +321,7 @@
     "flag": "Recorded video",
     "credits": true,
     "duration": 4.033333,
-    "ms": 1782
+    "ms": 1776
   },
   "outdoor-flywheel": {
     "primary": "Try the challenge",
@@ -329,7 +329,7 @@
     "flag": "Recorded video",
     "credits": true,
     "duration": 6,
-    "ms": 2526
+    "ms": 2509
   },
   "outdoor-hover": {
     "primary": "Try the challenge",
@@ -337,7 +337,7 @@
     "flag": "Recorded video",
     "credits": true,
     "duration": 6,
-    "ms": 3150
+    "ms": 3184
   },
   "outdoor-surge": {
     "primary": "Try the challenge",
@@ -345,6 +345,6 @@
     "flag": "Recorded video",
     "credits": true,
     "duration": 6,
-    "ms": 2937
+    "ms": 2405
   }
 }
