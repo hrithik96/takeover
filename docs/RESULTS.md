@@ -83,3 +83,9 @@ node tools/verify.cjs --snapshot
 The [library report](library-results.json) records the actual control offered in Chrome and the renderer label after running each modeled attempt. The elapsed time includes driving the UI and, on modeled clips, opening and returning from comparison. It is not a measurement of inference latency. Reproducing a snapshot updates the recorded development digests. For verification of the supplied archive, skip snapshot creation and use the supplied hashes.
 
 The optional `Takeover-Studio-fixtures.zip` contains twelve additional 4K Physics-IQ development files with attribution and checksums. Unpack it under the source root to run `npm run test:fixtures`. Those clips are not required for the player. Use `python3 tools/fixtures.py physics_samples /tmp/fixtures.zip` to rebuild that archive from verified originals.
+
+## Browser differences
+
+On the first Linux CI run, Chrome 158.0.8127.88 offered **Drag through time** for **Uphill return**. On macOS, Chrome 134.0.6998.166 offered a trajectory overlay. The two environments differ in both browser version and platform. We have not isolated the cause. Library categories describe the evaluated examples. Check the action shown after opening the clip.
+
+Run `node tests/compatibility.cjs` after building to check the action in your installed Chrome. It exercises the selected ramp action and requires recorded scrubbing on **Magnet**. CI also checks privacy and interaction in current Chrome. The full regression suite uses a fixed Chrome for Testing build in CI to measure changes against a consistent browser. Use an up-to-date browser for personal files.

@@ -27,4 +27,15 @@ jobs:
       - run: npm run test:media
       - name: Install browser test driver
         run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.62.1
-      - run: npm run test:browser
+      - name: Test current Chrome with recorded and modeled paths
+        run: |
+          node tests/compatibility.cjs
+          node tests/privacy.cjs
+          node tests/experience.cjs
+      - name: Run strict motion regressions with a fixed Chrome for Testing build
+        run: |
+          archive="$RUNNER_TEMP/chrome-linux64.zip"
+          curl -fsSL --retry 3 https://storage.googleapis.com/chrome-for-testing-public/134.0.6998.165/linux64/chrome-linux64.zip -o "$archive"
+          echo "1d93094e9781d1b1deb634b4cbf21369e5fb91a374689037e7aa712445045b9d  $archive" | sha256sum --check
+          unzip -q "$archive" -d "$RUNNER_TEMP"
+          CHROME_PATH="$RUNNER_TEMP/chrome-linux64/chrome" npm run test:browser
