@@ -10,7 +10,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT.parent
 SOURCE_FILES = ['.gitattributes', '.github/ISSUE_TEMPLATE/bug.yml', '.github/pull_request_template.md',
-                '.gitignore', '.github/workflows/checks.yml', 'README.md', 'CONTRIBUTING.md',
+                '.gitignore', '.github/workflows/checks.yml', '.github/workflows/pages.yml', 'README.md', 'CONTRIBUTING.md',
                 'LICENSE', 'SECURITY.md', 'START.txt', 'package.json']
 FOLDERS = {'gallery': {'.mp4','.jpg','.json','.md'}, 'outdoors': {'.mp4','.jpg','.json','.md'},
            'native': {'.swift','.md','.cjs'},

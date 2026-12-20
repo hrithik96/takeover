@@ -1,5 +1,7 @@
 # Takeover
 
+[**Play Takeover in your browser**](https://hrithik96.github.io/takeover/) · The first load includes all 41 examples (about 35 MiB). Use desktop Chrome for the best tested experience.
+
 **Play a shot from a real video, then watch your attempt beside the original.** Takeover runs in a single HTML file. Pick one of 41 examples or open a video from your device. The player analyzes it locally and suggests an activity. No account, upload or API key is required.
 
 ![Recorded carom shot beside a simulated two-contact shot](docs/carom.gif)
@@ -8,7 +10,7 @@
 
 ## Play your first shot
 
-With Node.js 20 or later, run these commands in a terminal. The build has no package dependencies.
+Open the [live player](https://hrithik96.github.io/takeover/) and start at step 1 below. To build an offline copy instead, use Node.js 20 or later. The build has no package dependencies.
 
 ```sh
 git clone https://github.com/hrithik96/takeover.git
