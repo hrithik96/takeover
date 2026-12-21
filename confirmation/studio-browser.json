@@ -1,7 +1,7 @@
 {
   "suite": "confirmation",
   "browser": "134.0.6998.166",
-  "html": "32f64169842e6b7b602fe8c8f917ff0ed369fffb3b28327ceeca67250afc3910",
+  "html": "927d29c5744c062831db6a0036b898ed485d69d180054496d090f802034625ba",
   "harness": "85c7ab37f73e05eab819ece313682e4af499c2fff66b5cfa437678a25a8b20a3",
   "replayLocalized": 9,
   "localized": 5,
@@ -219,7 +219,7 @@
       ],
       "replayLocalized": false,
       "activity": "predict",
-      "ms": 981
+      "ms": 1972
     },
     {
       "id": "c02",
@@ -228,7 +228,7 @@
       "internal": null,
       "replayLocalized": false,
       "activity": "watch",
-      "ms": 1060
+      "ms": 1787
     },
     {
       "id": "c03",
@@ -373,7 +373,7 @@
       ],
       "replayLocalized": true,
       "activity": "lab",
-      "ms": 587
+      "ms": 1037
     },
     {
       "id": "c04",
@@ -430,7 +430,7 @@
       ],
       "replayLocalized": true,
       "activity": "grab",
-      "ms": 1027
+      "ms": 1487
     },
     {
       "id": "c05",
@@ -439,7 +439,7 @@
       "internal": null,
       "replayLocalized": false,
       "activity": "watch",
-      "ms": 901
+      "ms": 1428
     },
     {
       "id": "c06",
@@ -541,7 +541,7 @@
       ],
       "replayLocalized": true,
       "activity": "grab",
-      "ms": 1079
+      "ms": 1613
     },
     {
       "id": "c07",
@@ -607,7 +607,7 @@
       ],
       "replayLocalized": true,
       "activity": "grab",
-      "ms": 1141
+      "ms": 1489
     },
     {
       "id": "c08",
@@ -689,7 +689,7 @@
       ],
       "replayLocalized": true,
       "activity": "lab",
-      "ms": 694
+      "ms": 1027
     },
     {
       "id": "c09",
@@ -698,7 +698,7 @@
       "internal": null,
       "replayLocalized": false,
       "activity": "watch",
-      "ms": 915
+      "ms": 1382
     },
     {
       "id": "c10",
@@ -782,7 +782,7 @@
       ],
       "replayLocalized": true,
       "activity": "grab",
-      "ms": 978
+      "ms": 1391
     },
     {
       "id": "c11",
@@ -791,7 +791,7 @@
       "internal": null,
       "replayLocalized": false,
       "activity": "grab",
-      "ms": 1068
+      "ms": 1408
     },
     {
       "id": "c12",
@@ -918,7 +918,7 @@
       ],
       "replayLocalized": true,
       "activity": "lab",
-      "ms": 523
+      "ms": 734
     },
     {
       "id": "c13",
@@ -927,7 +927,7 @@
       "internal": null,
       "replayLocalized": false,
       "activity": "grab",
-      "ms": 1170
+      "ms": 1657
     },
     {
       "id": "c14",
@@ -1081,7 +1081,7 @@
       ],
       "replayLocalized": true,
       "activity": "lab",
-      "ms": 527
+      "ms": 806
     },
     {
       "id": "c15",
@@ -1181,7 +1181,7 @@
       ],
       "replayLocalized": true,
       "activity": "lab",
-      "ms": 560
+      "ms": 806
     }
   ]
 }

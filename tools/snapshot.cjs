@@ -5,7 +5,7 @@
 const fs=require('node:fs'),{createHash}=require('node:crypto'),path=require('node:path');
 process.chdir(path.join(__dirname,'..'));
 const hash=f=>createHash('sha256').update(fs.readFileSync(f)).digest('hex');
-const files=['tools/build.cjs','tools/integrity.cjs','tools/evaluate-current.cjs','tools/browser-eval.cjs','tests/library.cjs','dist/index.html','docs/library-results.json','docs/robustness.json','tools/robustness.cjs'];
+const files=['tools/vision.cjs','tools/video-model.cjs','tools/local-vision.py','tools/build.cjs','tools/integrity.cjs','tools/evaluate-current.cjs','tools/browser-eval.cjs','tests/library.cjs','dist/index.html','docs/library-results.json','docs/robustness.json','tools/robustness.cjs'];
 for(const dir of ['src','examples','gallery','outdoors']){
  for(const file of fs.readdirSync(dir,{recursive:true})){
   const f=path.join(dir,file);

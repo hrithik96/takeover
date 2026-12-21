@@ -56,7 +56,7 @@ for(const id of order){
  caption.append(title,subtitle,tag);b.append(frame,caption);
  b.onpointerenter=e=>{if(e.pointerType==='mouse')preview(b,preset)};
  b.onpointerleave=stopPreview;
- b.onclick=()=>{load(null,id);$('source').focus({preventScroll:true})};
+ b.onclick=()=>{load(null,id,visionExamples);$('source').focus({preventScroll:true})};
  $('examples').append(b);
 }
 function setWide(on,opener=null){

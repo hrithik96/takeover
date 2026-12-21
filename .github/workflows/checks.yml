@@ -24,8 +24,11 @@ jobs:
           google-chrome --version
       - run: npm run verify
       - run: npm test
+      - run: python3 tests/local-vision.py
+      - run: node tests/forecast.cjs --real
       - run: npm run test:media
       - name: Install browser test driver
         run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.62.1
       - run: node tests/compatibility.cjs
+      - run: node tests/lesson.cjs
       - run: npm run test:browser

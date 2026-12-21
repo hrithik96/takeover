@@ -22,10 +22,16 @@ jobs:
       - name: Collect the verified player and its notices
         run: |
           mkdir -p site/docs site/gallery site/outdoors
-          cp dist/index.html LICENSE SECURITY.md site/
-          cp docs/MEDIA.md site/docs/
+          node tools/vision.cjs site
+          cp LICENSE SECURITY.md site/
+          cp docs/{MEDIA,VISION,local-vision,moments,forecast,scene-eval}.md site/docs/
           cp gallery/MEDIA.md site/gallery/
           cp outdoors/MEDIA.md site/outdoors/
+      - name: Test the assembled site in Chrome
+        run: |
+          python3 tests/local-vision.py
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.62.1
+          VISION_SITE=site VISION_DEEP=1 node tests/vision.cjs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: site

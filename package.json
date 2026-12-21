@@ -7,6 +7,7 @@
     "node": ">=20"
   },
   "scripts": {
+    "build:vision": "npm run build && node tools/vision.cjs",
     "build": "node tools/build.cjs",
     "test": "node tools/test.cjs",
     "test:browser": "npm run build && node tools/browser-tests.cjs",

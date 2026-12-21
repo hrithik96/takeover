@@ -22,15 +22,15 @@ for(const dir of ['gallery','outdoors']){
   examples[p.id]={...p,thumb:fs.readFileSync(dir+'/'+p.id+'.jpg').toString('base64'),bytes:bytes.toString('base64')};
  }
 }
-const modules=['flow','rephoto','bridge','athlete','interpolate','field','tether'];
+const modules=['flow','rephoto','bridge','athlete','interpolate','field','tether','moments','scenequestions','challenge','forecast','forecastui','probe'];
 sources.splice(-1,0,...modules);
-const inline=['window','export','jumpui','pointui','slowui','fieldui','tetherui','reactionui'].map(n=>read('src/'+n+'.js')).join('\n;\n');
+const inline=['vision','window','export','jumpui','pointui','slowui','fieldui','tetherui','reactionui'].map(n=>read('src/'+n+'.js')).join('\n;\n');
 const worker=['tracks','shorttrack','jump','timing','orbit','descent'].map(name=>read('src/'+name+'.js')).join('\n;\n')+'\n'+read('src/worker.js');
 new (require('node:vm').Script)(worker,{filename:'worker.js'});
 const js = 'const catalog='+read('src/catalog.json')+';\nconst workerSource='+JSON.stringify(worker)+';\nconst samples='+JSON.stringify(examples)+';\n'+sources.map(name=>read('src/'+name+'.js').replace('/*LIBRARY*/',()=>read('src/library.js')).replace('/*TOOLS*/',()=>inline)).join('\n;\n');
 new (require("node:vm").Script)(js,{filename:"takeover.js"});
 if(/<\/script/i.test(js)) throw Error('Unsafe script boundary');
-const html = require('./integrity.cjs')(read('src/player.html').replace('/*STYLE*/',()=>read('src/studio.css')).replace('/*BUNDLE*/',()=>js));
+const html = require('./integrity.cjs')(read('src/player.html').replace('/*STYLE*/',()=>read('src/studio.css')+'\n'+read('src/challenge.css')).replace('/*BUNDLE*/',()=>js));
 fs.mkdirSync('dist',{recursive:true});
 fs.writeFileSync('dist/index.html',html);
 console.log(crypto.createHash('sha256').update(html).digest('hex'),'dist/index.html');

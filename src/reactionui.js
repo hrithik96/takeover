@@ -73,7 +73,8 @@ $('reaction').onclick=async()=>{
   if(!active()||!['ready','result'].includes(phase))return;
   ready();phase='preview';buttons(true);tap.disabled=true;tap.textContent='Get ready';
   controls('Watch for this frame','Catch it with a tap or Space.');
-  const goal=targets[round],from=Math.max(0,goal-36),end=Math.min(frames.length-1,goal+24);
+  const goal=targets[round],targetTime=frames[goal].t;
+  const from=frames.findIndex(f=>f.t>=targetTime-1.5),end=frames.findLastIndex(f=>f.t<=targetTime+1);
   const beginAt=performance.now()+1100;
   function tick(now){
    if(!active())return;
@@ -103,7 +104,8 @@ $('reaction').onclick=async()=>{
   first.caption.textContent=(caught?'Yours':'End')+' · '+a.toFixed(3)+' s';
   second.box.hidden=false;second.draw(goal);second.caption.textContent='Target · '+b.toFixed(3)+' s';
   const score=delta===0?'Same sample · 0 ms':Math.abs(delta)+' ms '+(delta<0?'early':'late');
-  controls(caught?score:'Time ran out','Compared in clip time at '+rate+'× playback. Samples are about 42 ms apart.');
+  const interval=Math.round(1000*(frames.at(-1).t-frames[0].t)/(frames.length-1));
+  controls(caught?score:'Time ran out','Compared in clip time at '+rate+'× playback. Samples average '+interval+' ms apart.');
   start.textContent='Retry';buttons(false);
  }
  label('Timing practice');controls('Finding a target','Looking for motion near the strongest change in the clip.');
@@ -111,7 +113,13 @@ $('reaction').onclick=async()=>{
  try{
   const width=Math.min(360,Math.floor(Math.sqrt(78000*clip.videoWidth/clip.videoHeight)));
   if(width<64)throw Error('Unsupported aspect ratio');
-  frames=await sampleWindow(timeline?.peak??(saved||clip.duration/2),4,width,24);
+  const center=timeline?.peak??(saved||clip.duration/2);
+  const start=clamp(center-2,0,Math.max(0,clip.duration-4));
+  const cached=replayFrames?.filter(f=>f.t>=start&&f.t<=start+4);
+  // Avoid dozens of expensive 4K seeks for an already decoded interval.
+  if(cached?.length>=16&&cached.at(-1).t>=Math.min(start+4,clip.duration)-.15){
+   frames=cached.map(f=>Object.assign(new ImageData(f.data,f.width,f.height),{t:f.t}));
+  }else frames=await sampleWindow(center,4,width,24);
   if(!active())return;
   targets=reactionTargets(frames);
   if(!targets.length)return leave('No clear movement with enough replay time. Try another clip.');

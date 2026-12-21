@@ -15,6 +15,17 @@
 <div id="stage" class="stage"><video playsinline muted id="clip" preload="auto" disablePictureInPicture disableRemotePlayback></video><canvas id="reference" hidden aria-hidden="true"></canvas><canvas id="overlay" role="application" hidden aria-label="Interactive video frame"></canvas><div id="empty" class="empty">Opening video…</div><span class="pane-tag" id="originalPane" hidden>Recorded</span><span class="pane-tag sim-pane" id="attemptPane" hidden>Simulation</span><div id="powerRead" hidden>Pull back</div><div id="choose" hidden><button id="choice0"><canvas></canvas><span></span></button><button id="choice1"><canvas></canvas><span></span></button></div><button id="moment" hidden></button><div id="busy" class="busy"></div></div>
 <div class="rail" id="rail"><button id="toggle" class="plain">Play</button><input id="scrub" aria-label="Seek in current replay" type="range" min="0" max="1" step=".001" value="0"><span id="time" class="mono">0:00 / 0:00</span><button id="speed" class="plain" aria-label="Playback speed: 1×" title="Change playback speed">1×</button></div>
 
+<div id="insight" hidden>
+<div class="scene-switch" role="group" aria-label="Recorded moments" id="sceneSwitch" hidden></div>
+<div class="scene-copy" role="status"><strong id="visionTitle"></strong><div class="sub" id="visionDetail"></div></div>
+<div class="row insight-actions">
+<button class="plain" id="deeper" hidden>Look closer · 182 MB</button>
+<button id="study" hidden>Compare frames</button>
+<button id="probe" hidden>Inspect motion</button>
+<button id="forecast" hidden>Predict the path</button>
+<button id="tryInsight" hidden></button>
+</div>
+</div>
 <div class="line action">
 <div class="action-copy" aria-live="polite"><h1 id="title">Finding a moment…</h1><div class="sub" id="tip">You can watch while we check the video.</div></div>
 <div class="row buttons"><button id="paths" hidden aria-pressed="false">Show paths</button><button id="nextShot" hidden>Play from here</button><button id="compare" hidden>Compare</button><button id="back" hidden>Watch original</button><button id="changeJump" class="gold" hidden>Change jump height</button><button id="primary" class="gold" hidden>Try this shot</button></div>
@@ -26,6 +37,7 @@
 <details id="replayTools" class="drawer" hidden><summary>Replay tools</summary><div class="row drawer-body"><button id="saveReplay" hidden>Save replay</button></div></details>
 <details id="explore" class="drawer" hidden><summary>Explore this video</summary>
 <div id="tools" class="row drawer-body">
+<button id="askHere" hidden>Analyze here with AI</button>
 <button id="track" title="Follow a detail across recorded frames"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></svg>Track a point</button>
 <button id="smooth" title="Estimate in-between frames"><svg viewBox="0 0 24 24"><path d="M4 7a9 9 0 1 1 0 10M2 10v4M10 8l6 4-6 4z"/></svg>Smooth slow-mo</button>
 <button id="stir" title="Try a simulated flow effect"><svg viewBox="0 0 24 24"><path d="M2 7q4-4 10 0t10 0M2 12q4-4 10 0t10 0M2 17q4-4 10 0t10 0"/></svg>Stir particles</button>

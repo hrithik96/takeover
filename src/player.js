@@ -9,7 +9,7 @@ let epoch=0,url='',scan=null,mode='',activity=null,sim=null,speed=1,frameID=0,ru
 function stop(){cancelExport();$('review').open=false;removeSheet();unpin();disableLoop();cancelAnimationFrame(frameID);frameID=0;run=null;clip.pause()}
 function release(v){if(!v)return;v.pause();v.removeAttribute('src');v.load()}
 function clear(){
- cleanupTools();stopPreview();setWide(false);
+ clearVision();cleanupTools();stopPreview();setWide(false);
  setSpeed(1);returnToOriginal=null;
  resetReview();controller?.abort();activity?.engine?.release?.();
  for(const b of $('examples').children)b.removeAttribute('aria-pressed');
@@ -105,6 +105,15 @@ async function analyse(v,key,source,signal){
    }else if(++vanished>=4){rest=null;good=0;latest=null}
   }
   busy.style.width=(10+85*t/limit)+'%';
+ }
+ if(localClip||visionMode||location.hash==='#ai'){
+  // Legacy analysis uses a regular grid. Preserve actual decoded timestamps
+  // for the challenge and remove repeated frames from low-rate recordings.
+  if(dense?.length){
+   const byPixels=new Map(dense.map(f=>[f.data,f]));
+   analysisFrames=[...new Set(frames.map(f=>byPixels.get(f.data)))].filter(Boolean);
+  }else analysisFrames=frames;
+  if(v.videoWidth*v.videoHeight>2073600)replayFrames=dense?.length?dense:frames;
  }
  if(freeze&&freeze.t>.19){
    const id=freeze.white?1:0;
@@ -202,7 +211,7 @@ async function analyse(v,key,source,signal){
  const end=snap(w);
  return {...extra,type:'predict',t,still,target,end,points:track.points.map(p=>p.map(z=>z*w/thumb))}
 }
-async function load(file,name){
+async function load(file,name,withVision=false){
  clear();localClip=!!file;
  for(const tool of $('tools').children)tool.classList.toggle('recommended',!file&&catalog[name]?.tool===tool.id);
  window.scrollTo(0,0);const key=epoch;
@@ -232,6 +241,8 @@ async function load(file,name){
   if(d>=2&&d<=30.1&&w*h<=8300000&&w>=140&&h>=90&&Math.max(w,h)<4097&&h/w<3.2) a=await analyse(v,key,source,controller.signal).catch(error=>{if(key===epoch)console.warn('Analysis unavailable',error.name);return null});
   if(key!==epoch){a?.matte?.release?.();a?.engine?.release?.();return}
   release(v);scan=null;busy.style.width='0';activity=a;if(a?.type==='carom')a.bridge=createBridge(a.still,a.scene,a.reg,a.order,file?null:name);setupReview(a);layoutStage();
+  if((file||withVision)&&d>=.35)startVision(analysisFrames,controller.signal);
+  analysisFrames=null;
   if(!a){originalControls();return}
   if(clip.paused&&clip.currentTime<.01&&a.type==='lab'){
     clip.currentTime=a.t+(a.selection.model.end-a.t)*.36;
@@ -285,10 +296,16 @@ function drawer(id,visible){
 function layoutStage(){
  updateMoment();
  const watching=mode==='watch',playingAttempt=mode==='sim',split=playingAttempt&&!!run?.split;
+ show('insight',watching&&!!$('visionTitle').textContent);
  show('changeJump',watching&&!!activity?.jump);
  $('primary').classList.toggle('gold',!(watching&&activity?.jump));
  drawer('review',watching);
  drawer('explore',watching&&!scan&&clip.duration>=2&&clip.duration<=30.1);
+ const analyseHere=watching&&!scan&&clip.duration>=.35&&(localClip||!!visionMode);
+ const host=$('explore').hidden?$('reviewButtons'):$('tools');
+ if($('askHere').parentNode!==host)host.prepend($('askHere'));
+ show('askHere',analyseHere);
+ put('askHere',visionMode?'Analyze here with AI':'Analyze motion here');
  drawer('english',mode==='aim'&&activity?.type==='carom');
  const comparisonReady=playingAttempt&&!(activity?.round>1);
  const exportReady=comparisonReady&&typeof VideoEncoder==='function';
@@ -962,5 +979,6 @@ document.addEventListener('keydown',e=>{if(e.key!=='Escape'||e.defaultPrevented|
 window.addEventListener('pagehide',clear);
 document.addEventListener('visibilitychange',()=>{if(document.hidden){disableLoop();cancelPull();if(mode==='sim'&&run?.playing)$('toggle').click();if(mode==='lead'){stop();mode='predict';show('clip',false);show('overlay');$('primary').disabled=false;paintPrediction()}else if(mode==='cut')watch(activity.saved);else clip.pause()}});
 /*TOOLS*/
+if(visionMode&&visionExamples)return void load(null,'c02',true);
 load(null,'pool');
 })();

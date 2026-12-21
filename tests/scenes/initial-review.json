@@ -1,0 +1,17 @@
+{
+  "test07": {
+    "rating": "fits",
+    "title": "Follow the liquid",
+    "reason": "The separate study asks for a surface comparison with the rim, an explicitly permitted observation. A viewer can verify that the level hardly changes. Unlike the baseline it no longer asks users to tap the water to find the peak. This is a secondary observation only. It misses the match going out."
+  },
+  "test08": {
+    "rating": "unsupported",
+    "title": "Follow the outline",
+    "reason": "A rotating striker and falling dominoes are present, but the question names no subject in the scene. The generic outline question gives no cue about striker, dominoes, contact, toppling or pieces that stay upright. A permissive reading could apply it to the rotating striker."
+  },
+  "test09": {
+    "rating": "fits",
+    "title": "Follow the liquid",
+    "reason": "The red liquid rises inside the descending cover and falls outside. Comparing the levels is directly useful. The separate scoring task now asks for change anywhere."
+  }
+}

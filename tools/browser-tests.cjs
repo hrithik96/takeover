@@ -4,7 +4,7 @@ const { spawnSync } = require('node:child_process');
 const { resolve } = require('node:path');
 const suites = [
   'browser', 'privacy', 'decode', 'roundQA', 'ghost', 'served', 'bridge',
-  'pointui', 'slowui', 'studio', 'reactionui', 'library', 'tetherui', 'experience'
+  'pointui', 'slowui', 'studio', 'reactionui', 'library', 'tetherui', 'experience', 'challenge', 'forecastui', 'probe'
 ];
 const failures = [];
 for (const name of suites) {

@@ -16,7 +16,7 @@ FOLDERS = {'gallery': {'.mp4','.jpg','.json','.md'}, 'outdoors': {'.mp4','.jpg',
            'native': {'.swift','.md','.cjs'},
            'src': {'.css','.js', '.html', '.md', '.json', '.cjs'},
            'docs': {'.json', '.js', '.html', '.md', '.cjs', '.csv', '.jpg', '.gif'},
-           'tools': {'.cjs', '.py', '.json'}, 'tests': {'.cjs'},
+           'tools': {'.cjs', '.py', '.json'}, 'tests': {'.cjs','.py','.json','.md'},
            'examples': {'.jpg', '.mp4'}}
 for suite in ['benchmark', 'confirmation', 'replication']:
     FOLDERS[suite] = {'.json', '.sha256', '.md', '.py'}
@@ -59,7 +59,7 @@ def archive(label, files):
             if path.is_symlink() or path.resolve() != path or not path.is_file():
                 raise ValueError(f'Unexpected release input {rel}')
             data = path.read_bytes()
-            if label == 'player' and rel.endswith('MEDIA.md'):
+            if label == 'player' and rel.endswith('.md'):
                 data = re.sub(rb'\[([^]]+)\]\((?!https?://)[^)]+\)', rb'\1', data)
             if not data or str(Path.home()).encode() in data or str(ROOT).encode() in data:
                 raise ValueError(f'Empty file or private path in {rel}')

@@ -5,6 +5,11 @@ Open index.html in desktop Chrome. No server or sign-in is required.
 For your own video, choose or drop a local file. Try a steady, side-on shot
 under 30 seconds and 60 MiB. Keep the action in the first ten seconds.
 
+Select a thumbnail under your own video to jump to a moment. Try Inspect
+motion to pin two points and compare their timing. Predict the path appears
+only for a sufficiently clear track. The standalone file uses image analysis.
+The separate web build includes the optional AI models.
+
 Choose View all to browse 41 clips. Simulate changes the scene. Path
 overlays a model on a still. Review uses recorded footage. In Power jump,
 choose Change jump height and drag vertically. In Duck shower, open Explore this

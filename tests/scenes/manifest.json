@@ -1,0 +1,134 @@
+[
+  {
+    "id": "test01",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0188_full-videos_30FPS_perspective-center_take-1_trimmed-weight-on-ceramic.mp4",
+    "scene": "weight-on-ceramic",
+    "angle": "center",
+    "size": 9070347,
+    "sha256": "be24515ec985f13ac04f092d01f563b8cac75505cc2dc70bf4c78c3f0a597009",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test02",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0098_full-videos_30FPS_perspective-center_take-1_trimmed-magnet-transparent-peakaboo.mp4",
+    "scene": "magnet-transparent-peakaboo",
+    "angle": "center",
+    "size": 5380274,
+    "sha256": "8c006a88ea816811dca19409b95839c29f53b5cb254e5d21d8b827a5dc956354",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test03",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0050_full-videos_30FPS_perspective-center_take-1_trimmed-dominos-with-space.mp4",
+    "scene": "dominos-with-space",
+    "angle": "center",
+    "size": 10869291,
+    "sha256": "fc84b3a314c2a72d13211ddc75b4a07e4ad3fee641a19ce5f4d831a7a33e4b84",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test04",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0076_full-videos_30FPS_perspective-left_take-1_trimmed-light-on-mug.mp4",
+    "scene": "light-on-mug",
+    "angle": "left",
+    "size": 6712288,
+    "sha256": "7c8d8cbf5a40dc14ca6f8c97a46b646cc291ca59ea55b593ea6b220687083d53",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test05",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0077_full-videos_30FPS_perspective-center_take-1_trimmed-light-on-mug.mp4",
+    "scene": "light-on-mug",
+    "angle": "center",
+    "size": 6815737,
+    "sha256": "e6872663b1e397da71adc222ccb9d53bc42fde977d7af859ae07d4ca3aa5ec37",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test06",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0099_full-videos_30FPS_perspective-right_take-1_trimmed-magnet-transparent-peakaboo.mp4",
+    "scene": "magnet-transparent-peakaboo",
+    "angle": "right",
+    "size": 5840740,
+    "sha256": "c076b659be3769f5595fa8dfd0d39b83fc57c98dc743ec1d6523830b57bd22ae",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test07",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0110_full-videos_30FPS_perspective-center_take-1_trimmed-match.mp4",
+    "scene": "match",
+    "angle": "center",
+    "size": 6924439,
+    "sha256": "6999f8594e9a0aca6a8ebd54b46ce74a23f0fb1c0e6e26d074a0acbb0c7ade7d",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test08",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0056_full-videos_30FPS_perspective-center_take-1_trimmed-duck-and-dominos.mp4",
+    "scene": "duck-and-dominos",
+    "angle": "center",
+    "size": 8422971,
+    "sha256": "c13823169b8f339d2bd0ff30dfbd57562b94674938fc3fdabcbf273a5b4c42d0",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test09",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0165_full-videos_30FPS_perspective-right_take-1_trimmed-siphon.mp4",
+    "scene": "siphon",
+    "angle": "right",
+    "size": 7382071,
+    "sha256": "ee7370aca52c8373e0956626fdfcc19558512f6148f83ef23534e5dcd5c7a3a9",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test10",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0140_full-videos_30FPS_perspective-center_take-1_trimmed-paper-smoke.mp4",
+    "scene": "paper-smoke",
+    "angle": "center",
+    "size": 13303454,
+    "sha256": "a97e9a4e97bff20cb6fdceb3ee73222143d0341bb3f8f61d77a24b7c3f49ae92",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test11",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0164_full-videos_30FPS_perspective-center_take-1_trimmed-siphon.mp4",
+    "scene": "siphon",
+    "angle": "center",
+    "size": 8634156,
+    "sha256": "c1a29076bb1510e314be4345b3f95c7f1b01b97b283923874d933b2619133269",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "test12",
+    "source": "https://storage.googleapis.com/physics-iq-benchmark/full-videos/take-1/30FPS/0122_full-videos_30FPS_perspective-center_take-1_trimmed-mirror-teapot-rotate.mp4",
+    "scene": "mirror-teapot-rotate",
+    "angle": "center",
+    "size": 9674699,
+    "sha256": "8332b740391ebe01326a2801c08a86fa948132d7215a26c8806095b151ee407f",
+    "license": "CC BY 4.0",
+    "attribution": "Physics-IQ, \u00a92024 DeepMind Technologies Limited. Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]
