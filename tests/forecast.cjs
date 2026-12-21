@@ -61,6 +61,10 @@ const frames = synthetic();
 const original = structuredClone(frames);
 const path = find(frames, event);
 assert.deepEqual(find(frames, event), path);
+const interior = { ...event, start: .1, end: 1.5 };
+const cropped = find(frames.slice(1, -1), interior);
+check(frames, cropped, f => f, 1.5);
+assert.deepEqual(find(frames, interior), cropped);
 assert.deepEqual(frames, original);
 const irregular = frames.map((f, i) => ({ ...f, t: f.t + .007 * (i % 2) }));
 check(irregular, find(irregular, event), f => f, 1.5);
@@ -107,7 +111,20 @@ if (process.argv.includes('--real')) for (const id of ['0011', '0020']) {
   const peak = TakeoverMoments.detect(samples)[0];
   const track = find(samples, peak);
   const worst = check(samples, track, f => ballCentre(f, id === '0011'), 3);
-  assert.deepEqual(find(samples.filter(f => f.t >= peak.start && f.t <= peak.end), peak), track);
+  // A second valid component can win on the same ball. Verify both against
+  // the independent colour mask, including the exact frames used for scoring.
+  const window = samples.filter(f => f.t >= peak.start && f.t <= peak.end);
+  const local = find(window, peak);
+  const localWorst = check(window, local, f => ballCentre(f, id === '0011'), 3);
+  assert.equal(local.stop, track.stop);
+  assert.equal(local.end, track.end);
+  assert.ok(Math.abs(local.start - track.start) <= .100001, 'lead differs by more than one sample');
+  for (const point of local.points) {
+    const other = track.points.find(p => p.t === point.t);
+    if (other) assert.ok(Math.hypot((point.x-other.x)*width, (point.y-other.y)*height) <= 3,
+      'window changed the measured centre at ' + point.t);
+  }
+  console.log(id, 'window maximum distance to mask centre', localWorst.toFixed(2), 'px');
   if (id === '0020') {
     const pivot = track.points.find(p => p.t === track.stop);
     assert.ok(pivot.x > track.points[0].x && pivot.x > track.points.at(-1).x, 'missed direction reversal');
